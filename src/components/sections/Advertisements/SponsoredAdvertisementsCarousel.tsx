@@ -260,7 +260,7 @@ export function SponsoredAdvertisementsCarousel({ locale, items }: SponsoredAdve
 
       <div data-sponsored-handoff-content className="relative z-10 mx-auto max-w-[1380px] px-4 sm:px-6 md:px-8 will-change-transform">
         <div className="mb-6 flex items-center justify-between gap-3 md:mb-8">
-          <p data-home-reveal="eyebrow" className="text-xs uppercase tracking-[0.16em] text-blue-100/70">{t("headline")}</p>
+          <p data-home-reveal="eyebrow" className="pg-page-text text-xs uppercase tracking-[0.16em] text-blue-100/70">{t("headline")}</p>
           <div className="flex items-center gap-2">
             <button
               type="button"

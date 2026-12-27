@@ -67,15 +67,15 @@ export default async function ServiceDetailPage({
         <div className="mx-auto max-w-[1040px] px-5 md:px-8">
           <Link
             href="/services"
-            className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.12em] text-blue-200/90 transition hover:text-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300/60 focus-visible:ring-offset-2 focus-visible:ring-offset-bg-primary"
+            className="pg-page-text inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.12em] text-blue-200/90 transition hover:text-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300/60 focus-visible:ring-offset-2 focus-visible:ring-offset-bg-primary"
           >
             <span aria-hidden="true" className="rtl:rotate-180">←</span>
             {isArabic ? "العودة إلى الخدمات" : "Back to Services"}
           </Link>
 
           <div className="mt-6 max-w-3xl">
-            <PrimePageTitle>{t("title")}</PrimePageTitle>
-            <p className="mt-3 text-sm leading-7 text-text-secondary md:text-[15px]">{t("description")}</p>
+            <PrimePageTitle className="pg-page-text">{t("title")}</PrimePageTitle>
+            <p className="pg-page-text mt-3 text-sm leading-7 text-text-secondary md:text-[15px]">{t("description")}</p>
           </div>
 
           <PrimeCard className="pg-panel-pill mt-10 border border-white/[0.08] bg-white/[0.035] p-6 md:p-8">

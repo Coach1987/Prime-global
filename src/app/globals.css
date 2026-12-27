@@ -181,8 +181,9 @@
 /* ---------------------------------------------------------------------------
  * Light Mode = Dark Mode + a translucent white main background.
  *
- * Only the page background layers change. Text, frames, buttons, icons, cards
- * and effects keep their Dark Mode values, so never add colours for them here.
+ * Only the page background layers change, plus the text listed at the end that
+ * sits directly on that background. Frames, buttons, icons, cards, effects and
+ * all other text keep their Dark Mode values, so never add colours for them here.
  * ------------------------------------------------------------------------- */
 html[data-theme="light"] {
   /* Solid page canvas and the translucent washes above it */
@@ -244,6 +245,13 @@ html[data-theme="light"] .pg-panel-pill {
   background-color: #14181d;
 }
 
+/* Below desktop width this pill can sit over the hero text, so it stays clear */
+@media (min-width: 1024px) {
+  html[data-theme="light"] .pg-panel-pill-lg {
+    background-color: #14181d;
+  }
+}
+
 /* The original hover adds a little more white */
 html[data-theme="light"] a.pg-panel-pill:hover {
   background-color: #171a20;
@@ -256,6 +264,23 @@ html[data-theme="light"] .pg-panel-navy {
 
 html[data-theme="light"] .pg-panel-media {
   background-color: rgb(6 19 37 / 0.95);
+}
+
+/* Text placed directly on the white page. Opt-in per element: add the class
+ * only where the original pale colour cannot be read. The header classes apply
+ * while the bar is transparent; once scrolled it is dark and keeps its colours. */
+html[data-theme="light"] .pg-page-text,
+html[data-theme="light"] [data-over-page] .pg-header-text {
+  color: #071428;
+}
+
+/* Titles that paint their letters with a pale gradient */
+html[data-theme="light"] .pg-page-text.bg-clip-text {
+  background-image: none;
+}
+
+html[data-theme="light"] [data-over-page] .pg-header-bar {
+  background-color: #071428;
 }
 
 /* Theme switch: a single page cross-fade (see ThemeProvider) */

@@ -34,6 +34,7 @@ export function Header() {
   return (
     <>
       <header
+        data-over-page={!scrolled || undefined}
         className={cn(
           "fixed inset-x-0 top-0 z-50 transition-all duration-500",
           scrolled

@@ -14,11 +14,11 @@ export function SectionHeading({ eyebrow, title, description, className }: Secti
         <span className="h-1 w-1 rounded-full bg-accent-primary" />
         {eyebrow}
       </div>
-      <h2 data-home-reveal="heading" className="font-heading text-[28px] leading-tight text-text-primary sm:text-4xl md:text-[42px]">
+      <h2 data-home-reveal="heading" className="pg-page-text font-heading text-[28px] leading-tight text-text-primary sm:text-4xl md:text-[42px]">
         {title}
       </h2>
       {description && (
-        <p data-home-reveal="body" className="mx-auto mt-4 max-w-lg text-base leading-relaxed text-text-secondary md:text-lg">
+        <p data-home-reveal="body" className="pg-page-text mx-auto mt-4 max-w-lg text-base leading-relaxed text-text-secondary md:text-lg">
           {description}
         </p>
       )}

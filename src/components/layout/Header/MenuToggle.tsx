@@ -22,19 +22,19 @@ export function MenuToggle({ open, onToggle }: MenuToggleProps) {
       <span className="relative flex h-[14px] w-[18px] flex-col justify-between">
         <span
           className={cn(
-            "h-[1.5px] w-full origin-center bg-text-primary transition-transform duration-300 ease-premium-out",
+            "pg-header-bar h-[1.5px] w-full origin-center bg-text-primary transition-transform duration-300 ease-premium-out",
             open && "translate-y-[6px] rotate-45"
           )}
         />
         <span
           className={cn(
-            "h-[1.5px] w-full bg-text-primary transition-opacity duration-200",
+            "pg-header-bar h-[1.5px] w-full bg-text-primary transition-opacity duration-200",
             open && "opacity-0"
           )}
         />
         <span
           className={cn(
-            "h-[1.5px] w-full origin-center bg-text-primary transition-transform duration-300 ease-premium-out",
+            "pg-header-bar h-[1.5px] w-full origin-center bg-text-primary transition-transform duration-300 ease-premium-out",
             open && "-translate-y-[6px] -rotate-45"
           )}
         />

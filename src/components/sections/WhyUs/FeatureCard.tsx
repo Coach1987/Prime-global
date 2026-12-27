@@ -37,11 +37,11 @@ export function FeatureCard({ item, showDivider }: FeatureCardProps) {
           />
         </div>
 
-        <h3 className="mt-3 font-heading text-lg text-text-primary transition-colors duration-300 group-hover:text-accent-bright">
+        <h3 className="pg-page-text mt-3 font-heading text-lg text-text-primary transition-colors duration-300 group-hover:text-accent-bright">
           {t("title")}
         </h3>
 
-        <p className="mt-2 max-w-[260px] text-[15px] leading-relaxed text-text-secondary">
+        <p className="pg-page-text mt-2 max-w-[260px] text-[15px] leading-relaxed text-text-secondary">
           {t("description")}
         </p>
       </div>

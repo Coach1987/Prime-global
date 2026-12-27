@@ -19,13 +19,13 @@ export function HeroContent() {
       </div>
 
       <h1
-        className="min-h-[73px] animate-fade-up font-heading text-[34px] leading-[1.02] tracking-[-0.025em] text-white opacity-0 sm:text-[44px] md:text-[56px] lg:min-h-[200px] lg:text-[64px]"
+        className="pg-page-text min-h-[73px] animate-fade-up font-heading text-[34px] leading-[1.02] tracking-[-0.025em] text-white opacity-0 sm:text-[44px] md:text-[56px] lg:min-h-[200px] lg:text-[64px]"
         style={{ animationDelay: "0.2s" }}
       >
         <span className="block">
           {t("headlineLine1")} {t("headlineLine2")}
         </span>
-        <span className="mt-1 block bg-gradient-to-r from-white via-slate-200 to-blue-300 bg-clip-text text-transparent">
+        <span className="pg-page-text mt-1 block bg-gradient-to-r from-white via-slate-200 to-blue-300 bg-clip-text text-transparent">
           {t("headlineLine3")}
         </span>
       </h1>
@@ -33,7 +33,7 @@ export function HeroContent() {
       <div className="mx-auto mt-5 h-px w-16 animate-fade-up bg-gradient-to-r from-transparent via-blue-400/80 to-transparent opacity-0 sm:mt-6 sm:w-20" style={{ animationDelay: "0.26s" }} />
 
       <p
-        className="mx-auto mt-5 min-h-[84px] max-w-[620px] animate-fade-up px-2 text-[15px] leading-7 text-slate-300/85 opacity-0 sm:mt-6 sm:text-base sm:leading-8 lg:min-h-[96px]"
+        className="pg-page-text mx-auto mt-5 min-h-[84px] max-w-[620px] animate-fade-up px-2 text-[15px] leading-7 text-slate-300/85 opacity-0 sm:mt-6 sm:text-base sm:leading-8 lg:min-h-[96px]"
         style={{ animationDelay: "0.32s" }}
       >
         {t("subtext")}
