@@ -10,7 +10,9 @@ import { displaySerif, inter, tajawal } from "@/lib/fonts";
 import { AppFrame } from "@/components/layout/AppFrame";
 import { SmoothScrollProvider } from "@/components/shared/SmoothScrollProvider";
 import { cn } from "@/lib/utils/cn";
-import { readServerSessionRole } from "@/lib/server/security/page-access";
+import { ThemeProvider } from "@/components/theme/ThemeProvider";
+import { readThemeContext } from "@/lib/theme/server";
+import { THEME_CHROME_COLOR } from "@/lib/theme/theme";
 import "../globals.css";
 
 export function generateStaticParams() {
@@ -77,11 +79,15 @@ export async function generateMetadata({
   };
 }
 
-export const viewport: Viewport = {
-  width: "device-width",
-  initialScale: 1,
-  themeColor: "#0A0E14",
-};
+export async function generateViewport(): Promise<Viewport> {
+  const { theme } = await readThemeContext();
+
+  return {
+    width: "device-width",
+    initialScale: 1,
+    themeColor: THEME_CHROME_COLOR[theme],
+  };
+}
 
 export default async function LocaleLayout({
   children,
@@ -108,7 +114,7 @@ export default async function LocaleLayout({
   // useTranslations (Header, Hero, Services, WhyUs, Testimonials, FAQ,
   // Footer — all of them) will silently fail to resolve translations.
   const messages = await getMessages();
-  const sessionRole = await readServerSessionRole();
+  const { session, scope, theme } = await readThemeContext();
 
   const dir = locale === "ar" ? "rtl" : "ltr";
 
@@ -130,6 +136,7 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       dir={dir}
+      data-theme={theme}
       className={cn(displaySerif.variable, inter.variable, tajawal.variable)}
       style={
         {
@@ -149,9 +156,11 @@ export default async function LocaleLayout({
             dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
           />
 
-          <SmoothScrollProvider>
-            <AppFrame initialRole={sessionRole}>{children}</AppFrame>
-          </SmoothScrollProvider>
+          <ThemeProvider initialTheme={theme} initialScope={scope}>
+            <SmoothScrollProvider>
+              <AppFrame initialRole={session?.role ?? null}>{children}</AppFrame>
+            </SmoothScrollProvider>
+          </ThemeProvider>
         </NextIntlClientProvider>
         <GoogleAnalytics gaId="G-T0NWSPSHXX" />
       </body>

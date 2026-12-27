@@ -9,6 +9,7 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 import { MenuToggle } from "./MenuToggle";
 import { MobileMenu } from "./MobileMenu";
 import { AuthActions } from "./AuthActions";
+import { ThemeToggle } from "@/components/theme/ThemeToggle";
 
 export function Header() {
   const scrolled = useScrolled(60);
@@ -22,7 +23,7 @@ export function Header() {
   }, [menuOpen]);
 
   useEffect(() => {
-    const mq = window.matchMedia("(min-width:768px)");
+    const mq = window.matchMedia("(min-width:1280px)");
     const handle = () => mq.matches && setMenuOpen(false);
 
     mq.addEventListener("change", handle);
@@ -36,11 +37,11 @@ export function Header() {
         className={cn(
           "fixed inset-x-0 top-0 z-50 transition-all duration-500",
           scrolled
-            ? "h-[72px] border-b border-[#c9ab76]/20 bg-[#06111d]/74 backdrop-blur-[30px] shadow-[0_18px_50px_rgba(0,0,0,0.35)] md:h-[74px]"
+            ? "h-[72px] border-b border-[#c9ab76]/20 bg-[var(--pg-header-bg)] backdrop-blur-[30px] shadow-[0_18px_50px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.35*var(--pg-shadow-gain,1)))] md:h-[74px]"
             : "h-[72px] bg-transparent md:h-[92px]"
         )}
       >
-        <div className="mx-auto flex h-full max-w-[1380px] items-center justify-between px-4 ltr:pl-2 rtl:pr-2 sm:px-5 sm:ltr:pl-3 sm:rtl:pr-3 md:px-10">
+        <div className="relative mx-auto flex h-full max-w-[1380px] items-center justify-between px-4 ltr:pl-2 rtl:pr-2 sm:px-5 sm:ltr:pl-3 sm:rtl:pr-3 md:px-10">
 
           <div className="origin-left rtl:origin-right">
             <Logo scrolled={scrolled} />
@@ -52,9 +53,13 @@ export function Header() {
 
             <AuthActions />
 
-            <div className="hidden md:block">
+            <div className="hidden xl:block">
               <LanguageSwitcher />
             </div>
+
+            {/* With the full navigation this sits in the bar's own side padding,
+                so the navigation keeps exactly the width it had. */}
+            <ThemeToggle variant="compact" className="xl:absolute xl:end-1" />
 
             <MenuToggle
               open={menuOpen}

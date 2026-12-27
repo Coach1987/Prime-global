@@ -60,7 +60,7 @@ export function TestimonialCard({
         duration-500
         hover:-translate-y-2
         hover:border-blue-300/35
-        hover:shadow-[0_28px_70px_rgba(15,80,160,0.22)]
+        hover:shadow-[0_28px_70px_rgb(var(--pg-glow-rgb,15_80_160)/calc(0.22*var(--pg-glow-gain,1)))]
         sm:p-8
       "
     >
@@ -147,12 +147,12 @@ export function TestimonialCard({
             bg-gradient-to-br
             from-blue-500/25
             via-slate-700/40
-            to-[#07111e]
+            to-[rgb(var(--pg-canvas-rgb,7_17_30))]
             text-sm
             font-semibold
             tracking-wide
             text-blue-200
-            shadow-[0_8px_24px_rgba(20,80,160,0.18)]
+            shadow-[0_8px_24px_rgb(var(--pg-glow-rgb,20_80_160)/calc(0.18*var(--pg-glow-gain,1)))]
           "
         >
           {testimonial.initials}

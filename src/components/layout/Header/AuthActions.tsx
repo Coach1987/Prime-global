@@ -344,7 +344,7 @@ export function AuthActions({ mobile = false, onNavigate }: AuthActionsProps) {
     : primeButtonClasses("secondary") + " min-h-11 px-4 py-2.5";
 
   if (!resolved) {
-    return <div className={mobile ? "mt-10" : "hidden md:flex"} aria-hidden="true" />;
+    return <div className={mobile ? "mt-10" : "hidden xl:flex"} aria-hidden="true" />;
   }
 
   if (!authState) {
@@ -386,7 +386,7 @@ export function AuthActions({ mobile = false, onNavigate }: AuthActionsProps) {
   const links = authState.role === "candidate" ? candidateLinks : authState.role === "employer" ? employerLinks : staffLinks;
 
   return (
-    <div className={mobile ? "mt-10 flex w-full flex-col gap-3" : "hidden items-center gap-2 md:flex"}>
+    <div className={mobile ? "mt-10 flex w-full flex-col gap-3" : "hidden items-center gap-2 xl:flex"}>
       <div
         ref={menuRootRef}
         className={mobile ? "rounded-2xl border border-blue-200/20 p-4" : "group relative"}
@@ -428,7 +428,7 @@ export function AuthActions({ mobile = false, onNavigate }: AuthActionsProps) {
               className="h-6 w-6 rounded-full object-cover"
             />
           ) : (
-            <span className="inline-flex h-6 w-6 items-center justify-center rounded-full border border-blue-200/30 bg-[#0b1d35] text-[10px] font-semibold text-slate-100">
+            <span className="inline-flex h-6 w-6 items-center justify-center rounded-full border border-blue-200/30 bg-[rgb(var(--pg-surface-rgb,11_29_53))] text-[10px] font-semibold text-slate-100">
               {initials}
             </span>
           )}
@@ -440,7 +440,7 @@ export function AuthActions({ mobile = false, onNavigate }: AuthActionsProps) {
           role="menu"
           className={mobile
             ? `${menuOpen ? "mt-3 flex" : "hidden"} flex-col gap-2`
-            : `absolute right-0 top-full z-40 flex w-64 flex-col gap-2 rounded-2xl border border-blue-200/20 bg-[#081326]/95 p-3 shadow-[0_24px_48px_rgba(2,12,25,0.55)] transition-opacity duration-150 ${menuOpen ? "visible opacity-100 pointer-events-auto" : "pointer-events-none invisible opacity-0"}`}
+            : `absolute right-0 top-full z-40 flex w-64 flex-col gap-2 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,8_19_38)/0.95)] p-3 shadow-[0_24px_48px_rgb(var(--pg-shadow-rgb,2_12_25)/calc(0.55*var(--pg-shadow-gain,1)))] transition-opacity duration-150 ${menuOpen ? "visible opacity-100 pointer-events-auto" : "pointer-events-none invisible opacity-0"}`}
         >
           {links.map((item) => (
             <Link

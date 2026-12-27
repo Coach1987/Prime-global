@@ -116,7 +116,7 @@ function Modal({
         aria-modal="true"
         aria-label={title}
         aria-describedby="apply-dialog-description"
-        className="w-full max-w-xl rounded-3xl border border-blue-200/25 bg-[#0b1730] p-6 shadow-[0_28px_80px_rgba(0,0,0,0.45)]"
+        className="w-full max-w-xl rounded-3xl border border-blue-200/25 bg-[rgb(var(--pg-surface-rgb,11_23_48))] p-6 shadow-[0_28px_80px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.45*var(--pg-shadow-gain,1)))]"
       >
         <h2 className="font-heading text-3xl text-text-primary">{title}</h2>
         <p id="apply-dialog-description" className="mt-2 text-sm leading-6 text-text-secondary">

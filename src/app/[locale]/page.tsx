@@ -57,7 +57,7 @@ export default async function HomePage({
           src="/images/cinematic/tunisia-orbital-night.webp"
           position="object-[58%_50%]"
           priority
-          overlayClassName="bg-[linear-gradient(180deg,rgba(3,9,20,0.58)_0%,rgba(3,10,22,0.72)_45%,rgba(3,8,18,0.9)_100%)]"
+          overlayClassName="bg-[linear-gradient(180deg,rgb(var(--pg-scrim-rgb,3_9_20)/0.58)_0%,rgb(var(--pg-scrim-rgb,3_10_22)/0.72)_45%,rgb(var(--pg-scrim-rgb,3_8_18)/0.9)_100%)]"
         />
         <span data-home-bridge aria-hidden="true" className="pointer-events-none absolute inset-x-[14%] top-0 z-20 h-px origin-center bg-gradient-to-r from-transparent via-blue-200/45 to-transparent" />
         <SponsoredAdvertisementsSection locale={locale} />
@@ -86,7 +86,7 @@ export default async function HomePage({
         <CinematicBackground
           src="/images/cinematic/saudi-orbital-night.webp"
           position="object-[50%_46%]"
-          overlayClassName="bg-[linear-gradient(180deg,rgba(2,7,17,0.68)_0%,rgba(3,10,22,0.78)_48%,rgba(3,8,18,0.9)_100%)] md:bg-[linear-gradient(180deg,rgba(2,7,17,0.5)_0%,rgba(3,10,22,0.58)_44%,rgba(3,8,18,0.72)_100%)]"
+          overlayClassName="bg-[linear-gradient(180deg,rgb(var(--pg-scrim-rgb,2_7_17)/0.68)_0%,rgb(var(--pg-scrim-rgb,3_10_22)/0.78)_48%,rgb(var(--pg-scrim-rgb,3_8_18)/0.9)_100%)] md:bg-[linear-gradient(180deg,rgb(var(--pg-scrim-rgb,2_7_17)/0.5)_0%,rgb(var(--pg-scrim-rgb,3_10_22)/0.58)_44%,rgb(var(--pg-scrim-rgb,3_8_18)/0.72)_100%)]"
         />
         <span data-home-bridge aria-hidden="true" className="pointer-events-none absolute inset-x-[14%] top-0 z-20 h-px origin-center bg-gradient-to-r from-transparent via-blue-300/40 to-transparent" />
         <StatsSection />
@@ -107,7 +107,7 @@ export default async function HomePage({
         <CinematicBackground
           src="/images/cinematic/cairo-night.webp"
           position="object-[55%_50%]"
-          overlayClassName="bg-[linear-gradient(180deg,rgba(2,7,17,0.7)_0%,rgba(3,10,22,0.78)_46%,rgba(3,8,18,0.9)_100%)] md:bg-[linear-gradient(180deg,rgba(2,7,17,0.54)_0%,rgba(3,10,22,0.62)_44%,rgba(3,8,18,0.76)_100%)]"
+          overlayClassName="bg-[linear-gradient(180deg,rgb(var(--pg-scrim-rgb,2_7_17)/0.7)_0%,rgb(var(--pg-scrim-rgb,3_10_22)/0.78)_46%,rgb(var(--pg-scrim-rgb,3_8_18)/0.9)_100%)] md:bg-[linear-gradient(180deg,rgb(var(--pg-scrim-rgb,2_7_17)/0.54)_0%,rgb(var(--pg-scrim-rgb,3_10_22)/0.62)_44%,rgb(var(--pg-scrim-rgb,3_8_18)/0.76)_100%)]"
         />
         <span data-home-bridge aria-hidden="true" className="pointer-events-none absolute inset-x-[14%] top-0 z-20 h-px origin-center bg-gradient-to-r from-transparent via-blue-300/40 to-transparent" />
         <ContactSection />

@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { PrimeCard } from "@/components/ui/prime/PrimeCard";
 import { PrimePageTitle } from "@/components/ui/prime/PrimePageTitle";
+import { AppearanceSettings } from "@/components/theme/AppearanceSettings";
 import { primeButtonClasses } from "@/components/ui/prime/PrimeButton";
 
 type AuthMePayload = {
@@ -119,6 +120,10 @@ export function AdminAccountCenter({ locale }: { locale: string }) {
                   <a href={`/${alternateLocale}/admin/account`} className={primeButtonClasses("secondary", "sm")}>{alternateLocaleLabel}</a>
                 </div>
               </div>
+            </PrimeCard>
+
+            <PrimeCard className="p-5 lg:col-span-2">
+              <AppearanceSettings className="" headingClassName="font-heading text-2xl text-text-primary" />
             </PrimeCard>
           </div>
         ) : null}

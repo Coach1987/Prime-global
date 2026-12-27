@@ -34,7 +34,7 @@ export function NavMenu() {
   }
 
   return (
-    <nav aria-label="Primary" className="hidden md:flex items-center gap-2">
+    <nav aria-label="Primary" className="hidden xl:flex items-center gap-2">
       {NAV_ITEMS.map((item) => {
         const active = isActive(item.href);
         return (
@@ -45,7 +45,7 @@ export function NavMenu() {
             aria-current={active ? "page" : undefined}
             className={cn(
               "group relative inline-flex select-none items-center px-4 py-2 text-[13px] font-medium uppercase tracking-[0.1em] [caret-color:transparent] transition-colors duration-200",
-              "focus:outline-none focus-visible:rounded-md focus-visible:ring-2 focus-visible:ring-blue-300/70 focus-visible:ring-offset-2 focus-visible:ring-offset-[#06111d]",
+              "focus:outline-none focus-visible:rounded-md focus-visible:ring-2 focus-visible:ring-blue-300/70 focus-visible:ring-offset-2 focus-visible:ring-offset-[rgb(var(--pg-surface-rgb,6_17_29))]",
               active ? "text-text-primary" : "text-text-secondary hover:text-text-primary"
             )}
           >

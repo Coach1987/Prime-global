@@ -13,7 +13,7 @@ export function JobCard({ job }: JobCardProps) {
   const t = useTranslations("careers.jobs");
 
   return (
-    <article className="rounded-2xl border border-white/10 bg-[#0e1929]/80 p-6 shadow-[0_14px_42px_rgba(2,9,19,0.38)]">
+    <article className="rounded-2xl border border-white/10 bg-[rgb(var(--pg-surface-rgb,14_25_41)/0.8)] p-6 shadow-[0_14px_42px_rgb(var(--pg-shadow-rgb,2_9_19)/calc(0.38*var(--pg-shadow-gain,1)))]">
       <header className="flex flex-wrap items-start justify-between gap-4">
         <div>
           <h3 className="font-heading text-[26px] leading-tight text-white">{t(job.titleKey)}</h3>
@@ -46,7 +46,7 @@ export function JobCard({ job }: JobCardProps) {
         </div>
       </dl>
 
-      <details className="group mt-4 rounded-xl border border-white/10 bg-[#101d30]/60 p-4">
+      <details className="group mt-4 rounded-xl border border-white/10 bg-[rgb(var(--pg-surface-rgb,16_29_48)/0.6)] p-4">
         <summary className="cursor-pointer list-none text-sm font-semibold text-blue-200 marker:hidden">
           {t("details.toggle")}
         </summary>

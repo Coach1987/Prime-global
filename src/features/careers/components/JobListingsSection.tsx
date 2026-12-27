@@ -48,7 +48,7 @@ export function JobListingsSection() {
         <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">{t("description")}</p>
       </div>
 
-      <div className="rounded-2xl border border-white/10 bg-[#0d1624]/75 p-4 sm:p-6">
+      <div className="rounded-2xl border border-white/10 bg-[rgb(var(--pg-surface-rgb,13_22_36)/0.75)] p-4 sm:p-6">
         <div className="grid gap-4">
           <JobSearch value={search} onChange={onSearchChange} />
           <JobFilters filters={filters} onChange={onFiltersChange} />

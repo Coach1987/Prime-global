@@ -42,7 +42,7 @@ export default async function EmployersLandingPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(60%_35%_at_50%_10%,rgba(86,163,255,0.2),rgba(10,14,20,0))]" />
-      <section className="rounded-3xl border border-gold/20 bg-bg-secondary/70 p-8 shadow-[0_18px_80px_rgba(0,0,0,0.45)] backdrop-blur-xl md:p-12">
+      <section className="rounded-3xl border border-gold/20 bg-bg-secondary/70 p-8 shadow-[0_18px_80px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.45*var(--pg-shadow-gain,1)))] backdrop-blur-xl md:p-12">
         <p className="text-xs font-semibold uppercase tracking-[0.24em] text-gold">{t("eyebrow")}</p>
         <h1 className="mt-4 font-heading text-4xl leading-tight text-text-primary md:text-5xl">
           {t("title")}
@@ -55,7 +55,7 @@ export default async function EmployersLandingPage({
           <Link
             href={`/${locale}/employers/register`}
             data-tour="employer-create-account"
-            className="rounded-full border border-blue-100/45 bg-gradient-to-r from-[#2a85eb] via-[#4fa8ff] to-[#1d66c8] px-7 py-3 text-sm font-semibold text-white shadow-[0_14px_34px_rgba(67,149,246,0.3)] transition hover:-translate-y-0.5"
+            className="rounded-full border border-blue-100/45 bg-gradient-to-r from-[rgb(var(--pg-btn-from-rgb,42_133_235))] via-[rgb(var(--pg-btn-via-rgb,79_168_255))] to-[rgb(var(--pg-btn-to-rgb,29_102_200))] px-7 py-3 text-sm font-semibold text-[#fff] shadow-[0_14px_34px_rgb(var(--pg-glow-rgb,67_149_246)/calc(0.3*var(--pg-glow-gain,1)))] transition hover:-translate-y-0.5"
           >
             {t("register")}
           </Link>

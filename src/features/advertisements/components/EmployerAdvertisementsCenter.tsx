@@ -513,7 +513,7 @@ export function EmployerAdvertisementsCenter({ locale }: { locale: string }) {
 
   return (
     <main className={employerPageShell}>
-      <PrimeCard className="rounded-3xl border border-gold/20 bg-bg-secondary/80 p-7 shadow-[0_20px_70px_rgba(0,0,0,0.26)] backdrop-blur-xl md:p-10">
+      <PrimeCard className="rounded-3xl border border-gold/20 bg-bg-secondary/80 p-7 shadow-[0_20px_70px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.26*var(--pg-shadow-gain,1)))] backdrop-blur-xl md:p-10">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
             <h1 className="font-heading text-3xl text-text-primary md:text-4xl">{locale === "ar" ? "الإعلانات" : "Advertisements"}</h1>

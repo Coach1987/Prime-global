@@ -130,7 +130,7 @@ export function CountrySelector({
       />
 
       {open ? (
-        <div className="absolute z-40 mt-2 max-h-64 w-full overflow-auto rounded-2xl border border-blue-200/25 bg-[#071426] p-1 shadow-[0_24px_52px_rgba(2,10,20,0.55)]">
+        <div className="absolute z-40 mt-2 max-h-64 w-full overflow-auto rounded-2xl border border-blue-200/25 bg-[rgb(var(--pg-surface-rgb,7_20_38))] p-1 shadow-[0_24px_52px_rgb(var(--pg-shadow-rgb,2_10_20)/calc(0.55*var(--pg-shadow-gain,1)))]">
           {filtered.length === 0 ? (
             <div className="px-3 py-2 text-sm text-text-tertiary">{locale === "ar" ? "لا توجد نتائج" : "No matches"}</div>
           ) : (

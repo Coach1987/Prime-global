@@ -73,7 +73,7 @@ export function JobCategory({ category }: JobCategoryProps) {
   const t = useTranslations("careers.categories");
 
   return (
-    <article className="group rounded-2xl border border-white/10 bg-[#0d1624]/85 p-6 transition-all duration-300 hover:border-blue-300/30 hover:bg-[#111d30]/90">
+    <article className="group rounded-2xl border border-white/10 bg-[rgb(var(--pg-surface-rgb,13_22_36)/0.85)] p-6 transition-all duration-300 hover:border-blue-300/30 hover:bg-[rgb(var(--pg-surface-rgb,17_29_48)/0.9)]">
       <div className="flex items-start justify-between gap-3">
         <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/15 bg-white/[0.03]">
           <CategoryIcon icon={category.icon} />

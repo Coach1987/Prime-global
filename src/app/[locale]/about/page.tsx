@@ -53,7 +53,7 @@ export default async function AboutPage({
               <Link
                 key={capability.key}
                 href={capability.href}
-                className="group block rounded-[20px] border border-white/[0.08] bg-white/[0.03] p-5 shadow-[0_10px_30px_rgba(0,0,0,0.18)] backdrop-blur-xl transition-all duration-300 hover:border-blue-300/25 hover:bg-white/[0.05] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/60 focus-visible:ring-offset-2 focus-visible:ring-offset-bg-primary"
+                className="group block rounded-[20px] border border-white/[0.08] bg-white/[0.03] p-5 shadow-[0_10px_30px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.18*var(--pg-shadow-gain,1)))] backdrop-blur-xl transition-all duration-300 hover:border-blue-300/25 hover:bg-white/[0.05] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/60 focus-visible:ring-offset-2 focus-visible:ring-offset-bg-primary"
               >
                 <div className="mb-3 h-8 w-8 rounded-full border border-gold/30 bg-gold/[0.08]" aria-hidden="true" />
                 <h3 className="font-heading text-[20px] text-text-primary">

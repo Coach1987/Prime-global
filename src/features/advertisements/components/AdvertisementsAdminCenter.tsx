@@ -358,7 +358,7 @@ export function AdvertisementsAdminCenter({ locale }: { locale: string }) {
         {!authorized && !loading ? <p className="mt-8 text-sm text-text-secondary">{t("errors.unauthorized")}</p> : null}
 
         {authorized && showCreateForm ? (
-          <section className="mt-8 rounded-2xl border border-blue-200/25 bg-[#071429]/70 p-5">
+          <section className="mt-8 rounded-2xl border border-blue-200/25 bg-[rgb(var(--pg-surface-rgb,7_20_41)/0.7)] p-5">
             <h2 className="text-lg font-semibold text-text-primary">{t("create")}</h2>
             <p className="mt-1 text-xs text-text-tertiary">{t("uploadHint")}</p>
 
@@ -366,70 +366,70 @@ export function AdvertisementsAdminCenter({ locale }: { locale: string }) {
               <div className="grid gap-4 sm:grid-cols-2">
                 <label className="text-sm text-text-secondary">
                   {t("fields.titleEn")}
-                  <input required value={form.title_en} onChange={(event) => updateField("title_en", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[#08162b] px-3 py-2 text-sm text-text-primary" />
+                  <input required value={form.title_en} onChange={(event) => updateField("title_en", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[rgb(var(--pg-surface-rgb,8_22_43))] px-3 py-2 text-sm text-text-primary" />
                 </label>
                 <label className="text-sm text-text-secondary">
                   {t("fields.titleAr")}
-                  <input required dir="rtl" value={form.title_ar} onChange={(event) => updateField("title_ar", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[#08162b] px-3 py-2 text-sm text-text-primary" />
+                  <input required dir="rtl" value={form.title_ar} onChange={(event) => updateField("title_ar", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[rgb(var(--pg-surface-rgb,8_22_43))] px-3 py-2 text-sm text-text-primary" />
                 </label>
               </div>
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <label className="text-sm text-text-secondary">
                   {t("fields.descriptionEn")}
-                  <textarea required rows={4} value={form.description_en} onChange={(event) => updateField("description_en", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[#08162b] px-3 py-2 text-sm text-text-primary" />
+                  <textarea required rows={4} value={form.description_en} onChange={(event) => updateField("description_en", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[rgb(var(--pg-surface-rgb,8_22_43))] px-3 py-2 text-sm text-text-primary" />
                 </label>
                 <label className="text-sm text-text-secondary">
                   {t("fields.descriptionAr")}
-                  <textarea required dir="rtl" rows={4} value={form.description_ar} onChange={(event) => updateField("description_ar", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[#08162b] px-3 py-2 text-sm text-text-primary" />
+                  <textarea required dir="rtl" rows={4} value={form.description_ar} onChange={(event) => updateField("description_ar", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[rgb(var(--pg-surface-rgb,8_22_43))] px-3 py-2 text-sm text-text-primary" />
                 </label>
               </div>
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <label className="text-sm text-text-secondary">
                   {t("fields.ctaEn")}
-                  <input required value={form.cta_text_en} onChange={(event) => updateField("cta_text_en", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[#08162b] px-3 py-2 text-sm text-text-primary" />
+                  <input required value={form.cta_text_en} onChange={(event) => updateField("cta_text_en", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[rgb(var(--pg-surface-rgb,8_22_43))] px-3 py-2 text-sm text-text-primary" />
                 </label>
                 <label className="text-sm text-text-secondary">
                   {t("fields.ctaAr")}
-                  <input required dir="rtl" value={form.cta_text_ar} onChange={(event) => updateField("cta_text_ar", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[#08162b] px-3 py-2 text-sm text-text-primary" />
+                  <input required dir="rtl" value={form.cta_text_ar} onChange={(event) => updateField("cta_text_ar", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[rgb(var(--pg-surface-rgb,8_22_43))] px-3 py-2 text-sm text-text-primary" />
                 </label>
               </div>
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <label className="text-sm text-text-secondary">
                   {t("fields.altEn")}
-                  <input required value={form.media_alt_en} onChange={(event) => updateField("media_alt_en", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[#08162b] px-3 py-2 text-sm text-text-primary" />
+                  <input required value={form.media_alt_en} onChange={(event) => updateField("media_alt_en", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[rgb(var(--pg-surface-rgb,8_22_43))] px-3 py-2 text-sm text-text-primary" />
                 </label>
                 <label className="text-sm text-text-secondary">
                   {t("fields.altAr")}
-                  <input required dir="rtl" value={form.media_alt_ar} onChange={(event) => updateField("media_alt_ar", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[#08162b] px-3 py-2 text-sm text-text-primary" />
+                  <input required dir="rtl" value={form.media_alt_ar} onChange={(event) => updateField("media_alt_ar", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[rgb(var(--pg-surface-rgb,8_22_43))] px-3 py-2 text-sm text-text-primary" />
                 </label>
               </div>
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <label className="text-sm text-text-secondary">
                   {t("fields.targetUrl")}
-                  <input required type="url" value={form.target_url} onChange={(event) => updateField("target_url", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[#08162b] px-3 py-2 text-sm text-text-primary" />
+                  <input required type="url" value={form.target_url} onChange={(event) => updateField("target_url", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[rgb(var(--pg-surface-rgb,8_22_43))] px-3 py-2 text-sm text-text-primary" />
                 </label>
                 <label className="text-sm text-text-secondary">
                   {t("fields.priority")}
-                  <input required type="number" min={1} max={10000} value={form.priority} onChange={(event) => updateField("priority", Number(event.target.value || "0"))} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[#08162b] px-3 py-2 text-sm text-text-primary" />
+                  <input required type="number" min={1} max={10000} value={form.priority} onChange={(event) => updateField("priority", Number(event.target.value || "0"))} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[rgb(var(--pg-surface-rgb,8_22_43))] px-3 py-2 text-sm text-text-primary" />
                 </label>
               </div>
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <label className="text-sm text-text-secondary">
                   {t("fields.startsAt")}
-                  <input type="datetime-local" value={form.starts_at} onChange={(event) => updateField("starts_at", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[#08162b] px-3 py-2 text-sm text-text-primary" />
+                  <input type="datetime-local" value={form.starts_at} onChange={(event) => updateField("starts_at", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[rgb(var(--pg-surface-rgb,8_22_43))] px-3 py-2 text-sm text-text-primary" />
                 </label>
                 <label className="text-sm text-text-secondary">
                   {t("fields.endsAt")}
-                  <input type="datetime-local" value={form.ends_at} onChange={(event) => updateField("ends_at", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[#08162b] px-3 py-2 text-sm text-text-primary" />
+                  <input type="datetime-local" value={form.ends_at} onChange={(event) => updateField("ends_at", event.target.value)} className="mt-1.5 w-full rounded-lg border border-white/15 bg-[rgb(var(--pg-surface-rgb,8_22_43))] px-3 py-2 text-sm text-text-primary" />
                 </label>
               </div>
 
-              <div className="grid gap-3 rounded-xl border border-white/10 bg-[#050f1f]/70 p-4">
+              <div className="grid gap-3 rounded-xl border border-white/10 bg-[rgb(var(--pg-surface-rgb,5_15_31)/0.7)] p-4">
                 <label className="text-sm text-text-secondary">
                   {uploading ? t("saving") : t("fields.upload")}
                   <input
@@ -480,7 +480,7 @@ export function AdvertisementsAdminCenter({ locale }: { locale: string }) {
 
         {authorized ? (
           <div className="mt-8 grid gap-6 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
-            <section className="rounded-2xl border border-white/10 bg-[#071429]/70 p-4">
+            <section className="rounded-2xl border border-white/10 bg-[rgb(var(--pg-surface-rgb,7_20_41)/0.7)] p-4">
               <div className="mb-4 flex flex-wrap items-center gap-2">
                 {FILTERS.map((entry) => (
                   <button
@@ -502,7 +502,7 @@ export function AdvertisementsAdminCenter({ locale }: { locale: string }) {
                       key={item.id}
                       type="button"
                       onClick={() => setSelectedId(item.id)}
-                      className={`w-full rounded-xl border p-4 text-left transition ${selectedItem ? "border-blue-200/70 bg-blue-200/15" : "border-white/10 bg-[#08162b]/65 hover:border-blue-200/35"}`}
+                      className={`w-full rounded-xl border p-4 text-left transition ${selectedItem ? "border-blue-200/70 bg-blue-200/15" : "border-white/10 bg-[rgb(var(--pg-surface-rgb,8_22_43)/0.65)] hover:border-blue-200/35"}`}
                     >
                       <div className="flex items-center justify-between gap-3">
                         <h2 className="line-clamp-1 font-semibold text-text-primary">{isArabic ? item.title_ar : item.title_en}</h2>
@@ -516,12 +516,12 @@ export function AdvertisementsAdminCenter({ locale }: { locale: string }) {
                 })}
 
                 {!loading && items.length === 0 ? (
-                  <p className="rounded-xl border border-white/10 bg-[#08162b]/60 p-4 text-sm text-text-secondary">{t("empty")}</p>
+                  <p className="rounded-xl border border-white/10 bg-[rgb(var(--pg-surface-rgb,8_22_43)/0.6)] p-4 text-sm text-text-secondary">{t("empty")}</p>
                 ) : null}
               </div>
             </section>
 
-            <section className="rounded-2xl border border-white/10 bg-[#071429]/70 p-5">
+            <section className="rounded-2xl border border-white/10 bg-[rgb(var(--pg-surface-rgb,7_20_41)/0.7)] p-5">
               {!selected ? (
                 <p className="text-sm text-text-secondary">{t("empty")}</p>
               ) : (
