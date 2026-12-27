@@ -437,7 +437,7 @@ export function InterviewMeetingCenter({
   if (loading || !hasSession || !isAuthorized || !data) {
     return (
       <main className="mx-auto w-full max-w-[1180px] px-4 pb-20 pt-[124px] sm:px-6 md:px-8">
-        <section className="rounded-3xl border border-blue-200/20 bg-[var(--pg-card-bg)] p-7 text-sm text-text-secondary backdrop-blur-xl md:p-10">
+        <section className="rounded-3xl border border-blue-200/20 bg-[#081223]/82 p-7 text-sm text-text-secondary backdrop-blur-xl md:p-10">
           {error ?? (locale === "ar" ? "جارٍ تحميل مركز المقابلات..." : "Loading interview center...")}
         </section>
       </main>
@@ -544,7 +544,7 @@ export function InterviewMeetingCenter({
                       setSelectedAudioInput(value);
                       await transportRef.current?.setAudioInputDevice(value);
                     }}
-                    className="mt-1 w-full rounded-xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40))] px-3 py-2 text-sm text-text-primary"
+                    className="mt-1 w-full rounded-xl border border-blue-200/20 bg-[#071428] px-3 py-2 text-sm text-text-primary"
                   >
                     {audioInputs.map((device) => (
                       <option key={device.deviceId} value={device.deviceId}>{device.label}</option>
@@ -561,7 +561,7 @@ export function InterviewMeetingCenter({
                       setSelectedVideoInput(value);
                       await transportRef.current?.setVideoInputDevice(value);
                     }}
-                    className="mt-1 w-full rounded-xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40))] px-3 py-2 text-sm text-text-primary"
+                    className="mt-1 w-full rounded-xl border border-blue-200/20 bg-[#071428] px-3 py-2 text-sm text-text-primary"
                   >
                     {videoInputs.map((device) => (
                       <option key={device.deviceId} value={device.deviceId}>{device.label}</option>

@@ -16,7 +16,7 @@ export function FilePreview({ file, onClear }: FilePreviewProps) {
   }
 
   return (
-    <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/15 bg-[rgb(var(--pg-surface-rgb,16_28_46))] px-4 py-3 text-sm text-slate-200">
+    <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/15 bg-[#101c2e] px-4 py-3 text-sm text-slate-200">
       <div>
         <p className="font-medium text-white">{file.name}</p>
         <p className="text-xs text-slate-300">

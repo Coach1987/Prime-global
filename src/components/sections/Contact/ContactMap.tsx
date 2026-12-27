@@ -31,7 +31,6 @@ export function ContactMap() {
         <iframe
           title={t("title")}
           src={mapSrc}
-          data-contact-map
           className="absolute inset-0 h-full w-full grayscale-[20%] invert-[92%] contrast-[90%]"
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"

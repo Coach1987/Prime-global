@@ -27,7 +27,7 @@ export function IndustriesSection() {
           {INDUSTRY_KEYS.map((key, index) => (
             <article
               key={key}
-              className="group rounded-[24px] border border-white/10 bg-[linear-gradient(180deg,rgb(var(--pg-surface-rgb,8_18_35)/0.72),rgb(var(--pg-surface-rgb,8_18_35)/0.44))] p-6 shadow-[0_18px_45px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.24*var(--pg-shadow-gain,1)))] backdrop-blur-[6px]"
+              className="pg-panel-glass group rounded-[24px] border border-white/10 bg-[linear-gradient(180deg,rgba(8,18,35,0.72),rgba(8,18,35,0.44))] p-6 shadow-[0_18px_45px_rgba(0,0,0,0.24)] backdrop-blur-[6px]"
             >
               <div className="flex h-11 w-11 items-center justify-center rounded-full border border-blue-300/28 bg-blue-400/[0.1] text-blue-200">
                 <span className="text-sm font-semibold">0{index + 1}</span>

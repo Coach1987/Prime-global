@@ -22,7 +22,7 @@ export function LanguageSwitcher() {
     <div
       role="group"
       aria-label={t("language")}
-      className="flex items-center rounded-full border border-white/[0.08] bg-white/[0.03] p-0.5 text-[13px] font-medium"
+      className="pg-panel-pill flex items-center rounded-full border border-white/[0.08] bg-white/[0.03] p-0.5 text-[13px] font-medium"
     >
       {LOCALES.map((loc) => (
         <button
@@ -33,7 +33,7 @@ export function LanguageSwitcher() {
           className={cn(
             "rounded-full px-3.5 py-[7px] uppercase tracking-wide transition-colors duration-200",
             locale === loc
-              ? "bg-accent-primary text-[#fff]"
+              ? "bg-accent-primary text-white"
               : "text-text-secondary hover:text-text-primary"
           )}
         >

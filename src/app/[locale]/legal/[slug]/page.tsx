@@ -90,9 +90,9 @@ export default async function LegalDocumentPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
-      <section className="bg-bg-primary py-14 md:py-20">
+      <section className="bg-[var(--pg-section-bg,#0a0e14)] py-14 md:py-20">
         <div className="mx-auto w-full max-w-[940px] px-5 sm:px-6 md:px-8">
-          <div className="rounded-[24px] border border-white/10 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.7)] p-5 shadow-[0_22px_60px_rgb(var(--pg-shadow-rgb,3_10_28)/calc(0.35*var(--pg-shadow-gain,1)))] md:p-8">
+          <div className="pg-panel-navy rounded-[24px] border border-white/10 bg-[#071428]/70 p-5 shadow-[0_22px_60px_rgba(3,10,28,0.35)] md:p-8">
             <LegalMarkdown content={content} locale={locale} />
           </div>
         </div>

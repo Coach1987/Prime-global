@@ -20,7 +20,7 @@ export function CareersInfoSections() {
         {INFO_KEYS.map((key) => (
           <article
             key={key}
-            className="rounded-2xl border border-white/10 bg-[rgb(var(--pg-surface-rgb,15_24_40)/0.75)] p-6 shadow-[0_12px_40px_rgb(var(--pg-shadow-rgb,1_8_18)/calc(0.35*var(--pg-shadow-gain,1)))]"
+            className="rounded-2xl border border-white/10 bg-[#0f1828]/75 p-6 shadow-[0_12px_40px_rgba(1,8,18,0.35)]"
           >
             <h3 className="font-heading text-2xl leading-tight text-white">{t(`${key}.title`)}</h3>
             <p className="mt-3 text-sm leading-7 text-slate-300">{t(`${key}.description`)}</p>

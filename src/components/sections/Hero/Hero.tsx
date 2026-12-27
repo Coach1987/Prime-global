@@ -9,7 +9,7 @@ export function Hero() {
     <section
       id="hero"
       data-hero-root
-      className="relative min-h-[128svh] w-full overflow-x-clip bg-bg-primary lg:min-h-[165svh]"
+      className="relative min-h-[128svh] w-full overflow-x-clip bg-[rgb(var(--pg-canvas-rgb,10_14_20))] lg:min-h-[165svh]"
     >
       <div className="sticky top-0 flex h-[100svh] w-full items-start overflow-hidden pt-[72px] sm:pt-[94px]">
         <HeroBackground />

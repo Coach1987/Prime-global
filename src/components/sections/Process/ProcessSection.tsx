@@ -24,7 +24,7 @@ export function ProcessSection() {
           {STEP_KEYS.map((key, index) => (
             <div
               key={key}
-              className="rounded-[24px] border border-white/10 bg-[linear-gradient(180deg,rgb(var(--pg-surface-rgb,8_18_35)/0.7),rgb(var(--pg-surface-rgb,8_18_35)/0.42))] p-6 shadow-[0_18px_45px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.24*var(--pg-shadow-gain,1)))] backdrop-blur-[6px]"
+              className="pg-panel-glass rounded-[24px] border border-white/10 bg-[linear-gradient(180deg,rgba(8,18,35,0.7),rgba(8,18,35,0.42))] p-6 shadow-[0_18px_45px_rgba(0,0,0,0.24)] backdrop-blur-[6px]"
             >
               <div className="flex items-center justify-between">
                 <span className="text-[13px] font-semibold uppercase tracking-[0.24em] text-blue-300">

@@ -151,7 +151,7 @@ export function Footer() {
   return (
     <footer
       ref={footerRef}
-      className="relative isolate overflow-hidden border-t border-white/10 bg-[rgb(var(--pg-canvas-rgb,2_7_17))]"
+      className="relative isolate overflow-hidden border-t border-white/10 bg-[#020711]"
     >
       <FooterGlow />
 
@@ -160,7 +160,7 @@ export function Footer() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10"
       >
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgb(var(--pg-canvas-rgb,3_9_20))_0%,rgb(var(--pg-canvas-rgb,2_7_17))_55%,rgb(var(--pg-canvas-rgb,1_4_10))_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,#030914_0%,#020711_55%,#01040a_100%)]" />
 
         <div className="absolute -left-40 top-0 h-[420px] w-[420px] rounded-full bg-blue-600/[0.07] blur-[160px]" />
 
@@ -172,7 +172,7 @@ export function Footer() {
       <div className="relative mx-auto w-full max-w-[1380px] px-5 py-16 sm:px-6 md:px-10 md:py-20 lg:py-24">
         <div className="mb-14 flex items-center gap-4">
           <span className="h-px flex-1 bg-gradient-to-r from-transparent to-blue-400/25" />
-          <span className="h-1.5 w-1.5 rounded-full bg-blue-300 shadow-[0_0_12px_rgb(var(--pg-glow-rgb,125_211_252)/calc(0.8*var(--pg-glow-gain,1)))]" />
+          <span className="h-1.5 w-1.5 rounded-full bg-blue-300 shadow-[0_0_12px_rgba(125,211,252,0.8)]" />
           <span className="h-px flex-1 bg-gradient-to-l from-transparent to-blue-400/25" />
         </div>
 

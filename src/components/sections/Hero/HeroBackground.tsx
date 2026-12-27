@@ -1,7 +1,7 @@
 export function HeroBackground() {
   return (
     <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_34%,rgba(30,62,98,0.34)_0%,rgb(var(--pg-surface-rgb,9_20_38)/0.1)_34%,rgba(2,6,18,0)_70%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_34%,rgba(30,62,98,0.34)_0%,rgba(9,20,38,0.1)_34%,rgba(2,6,18,0)_70%)]" />
 
       <div data-hero-map className="absolute inset-0 bg-[url('/hero-world-map-bg.png')] bg-cover bg-center bg-no-repeat opacity-[0.72] contrast-[1.22] brightness-[1.04] saturate-[0.78] will-change-transform" />
 

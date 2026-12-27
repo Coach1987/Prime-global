@@ -267,7 +267,7 @@ export function SponsoredAdvertisementsCarousel({ locale, items }: SponsoredAdve
               onClick={moveToPreviousGroup}
               aria-label={isArabic ? "المجموعة السابقة" : "Previous group"}
               disabled={groupedItems.length <= 1}
-              className="rounded-full border border-blue-100/25 bg-[rgb(var(--pg-surface-rgb,7_22_44)/0.8)] px-3 py-1.5 text-xs text-blue-100 transition hover:border-blue-200/55 disabled:cursor-not-allowed disabled:opacity-45"
+              className="rounded-full border border-blue-100/25 bg-[#07162c]/80 px-3 py-1.5 text-xs text-blue-100 transition hover:border-blue-200/55 disabled:cursor-not-allowed disabled:opacity-45"
             >
               {isArabic ? "السابق" : "Previous"}
             </button>
@@ -276,7 +276,7 @@ export function SponsoredAdvertisementsCarousel({ locale, items }: SponsoredAdve
               onClick={moveToNextGroup}
               aria-label={isArabic ? "المجموعة التالية" : "Next group"}
               disabled={groupedItems.length <= 1}
-              className="rounded-full border border-blue-100/25 bg-[rgb(var(--pg-surface-rgb,7_22_44)/0.8)] px-3 py-1.5 text-xs text-blue-100 transition hover:border-blue-200/55 disabled:cursor-not-allowed disabled:opacity-45"
+              className="rounded-full border border-blue-100/25 bg-[#07162c]/80 px-3 py-1.5 text-xs text-blue-100 transition hover:border-blue-200/55 disabled:cursor-not-allowed disabled:opacity-45"
             >
               {isArabic ? "التالي" : "Next"}
             </button>
@@ -294,7 +294,7 @@ export function SponsoredAdvertisementsCarousel({ locale, items }: SponsoredAdve
             const target = resolveAdvertisementTarget(advertisement.targetUrl);
 
             return (
-              <PrimeCard key={advertisement.id} className="min-w-0 overflow-hidden border border-blue-100/15 bg-[rgb(var(--pg-surface-rgb,6_21_43)/0.7)] p-0 backdrop-blur-xl">
+              <PrimeCard key={advertisement.id} className="pg-panel-media min-w-0 overflow-hidden border border-blue-100/15 bg-[#06152b]/70 p-0 backdrop-blur-xl">
                 <div className="relative min-h-[220px] bg-[#02070f] md:min-h-[240px]">
                   {advertisement.mediaType === "video" ? (
                     <video
@@ -347,7 +347,7 @@ export function SponsoredAdvertisementsCarousel({ locale, items }: SponsoredAdve
                   {advertisement.mediaType === "video" ? null : (
                     <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/45 via-black/15 to-transparent" />
                   )}
-                  <div className="pointer-events-none absolute start-4 top-4 rounded-full border border-amber-200/30 bg-[rgb(var(--pg-amber-surface-rgb,59_40_20)/var(--pg-amber-surface-alpha,0.7))] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-amber-100">
+                  <div className="pointer-events-none absolute start-4 top-4 rounded-full border border-amber-200/30 bg-[#3b2814]/70 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-amber-100">
                     {t("badge")}
                   </div>
                 </div>

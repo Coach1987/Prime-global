@@ -338,7 +338,7 @@ export default function CandidateProfilePage() {
       <PrimeCard as="section" className="p-7 md:p-10">
         <div className="flex flex-col gap-5 border-b border-blue-200/15 pb-6 md:flex-row md:items-center md:justify-between">
           <div className="flex items-center gap-4">
-            <div className="h-20 w-20 overflow-hidden rounded-full border border-blue-200/25 bg-[rgb(var(--pg-surface-rgb,13_29_56))]">
+            <div className="h-20 w-20 overflow-hidden rounded-full border border-blue-200/25 bg-[#0d1d38]">
               {hasPhoto ? (
                 <img
                   src={`/api/candidates/profile-photo/content?v=${photoVersion}`}
@@ -366,37 +366,37 @@ export default function CandidateProfilePage() {
         </div>
 
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <article className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35)/0.8)] p-4">
+          <article className="rounded-2xl border border-blue-200/20 bg-[#061123]/80 p-4">
             <p className="text-xs uppercase tracking-[0.14em] text-text-tertiary">{isArabic ? "اكتمال الملف" : "Profile completion"}</p>
             <p className="mt-2 text-2xl font-semibold text-silver">{completionPercent}%</p>
           </article>
-          <article className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35)/0.8)] p-4">
+          <article className="rounded-2xl border border-blue-200/20 bg-[#061123]/80 p-4">
             <p className="text-xs uppercase tracking-[0.14em] text-text-tertiary">{isArabic ? "حالة التحقق" : "Verification"}</p>
             <p className="mt-2 text-sm font-semibold text-text-primary">{localizeCandidateStatus(verificationCase?.status ?? "pending_ai_analysis", uiLocale)}</p>
           </article>
-          <article className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35)/0.8)] p-4">
+          <article className="rounded-2xl border border-blue-200/20 bg-[#061123]/80 p-4">
             <p className="text-xs uppercase tracking-[0.14em] text-text-tertiary">{isArabic ? "حالة السيرة الذاتية" : "Current CV status"}</p>
             <p className="mt-2 text-sm font-semibold text-text-primary">{localizeCandidateStatus(cvStatus, uiLocale)}</p>
           </article>
-          <article className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35)/0.8)] p-4">
+          <article className="rounded-2xl border border-blue-200/20 bg-[#061123]/80 p-4">
             <p className="text-xs uppercase tracking-[0.14em] text-text-tertiary">{isArabic ? "آخر تحديث" : "Last update"}</p>
             <p className="mt-2 text-sm font-semibold text-text-primary" dir={isArabic ? "rtl" : "ltr"}>{lastUpdatedAt}</p>
           </article>
-          <article className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35)/0.8)] p-4">
+          <article className="rounded-2xl border border-blue-200/20 bg-[#061123]/80 p-4">
             <p className="text-xs uppercase tracking-[0.14em] text-text-tertiary">{isArabic ? "الطلبات" : "Applications"}</p>
             <p className="mt-2 text-2xl font-semibold text-silver">{applicationsCount}</p>
           </article>
-          <article className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35)/0.8)] p-4">
+          <article className="rounded-2xl border border-blue-200/20 bg-[#061123]/80 p-4">
             <p className="text-xs uppercase tracking-[0.14em] text-text-tertiary">{isArabic ? "المقابلات" : "Interviews"}</p>
             <p className="mt-2 text-2xl font-semibold text-silver">{interviewsCount}</p>
           </article>
-          <article className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35)/0.8)] p-4">
+          <article className="rounded-2xl border border-blue-200/20 bg-[#061123]/80 p-4">
             <p className="text-xs uppercase tracking-[0.14em] text-text-tertiary">{isArabic ? "الإشعارات" : "Notifications"}</p>
             <p className="mt-2 text-2xl font-semibold text-silver">{notificationsCount}</p>
           </article>
         </div>
 
-        <section className="mt-8 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+        <section className="mt-8 rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
           <h2 className="font-heading text-xl text-text-primary">{isArabic ? "بيانات الهوية" : "Identity"}</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2 text-sm text-text-secondary">
             <p>
@@ -411,13 +411,13 @@ export default function CandidateProfilePage() {
           </div>
         </section>
 
-        <section className="mt-8 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+        <section className="mt-8 rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
           <h2 className="font-heading text-xl text-text-primary">{isArabic ? "الملخص المهني" : "Professional Summary"}</h2>
           {summary ? <p className="mt-3 text-sm leading-7 text-text-secondary">{summary}</p> : <EmptyState text={isArabic ? "لم تتم إضافة ملخص مهني بعد." : "No professional summary added yet."} />}
         </section>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-2">
-          <section className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+          <section className="rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
             <h2 className="font-heading text-xl text-text-primary">{isArabic ? "المهارات" : "Key Skills"}</h2>
             {skills.length > 0 ? (
               <div className="mt-3 flex flex-wrap gap-2">
@@ -434,7 +434,7 @@ export default function CandidateProfilePage() {
             )}
           </section>
 
-          <section className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+          <section className="rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
             <h2 className="font-heading text-xl text-text-primary">{isArabic ? "اللغات" : "Languages"}</h2>
             {languages.length > 0 ? (
               <ul className="mt-3 space-y-2 text-sm text-text-secondary">
@@ -451,7 +451,7 @@ export default function CandidateProfilePage() {
         </div>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-2">
-          <section className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+          <section className="rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
             <h2 className="font-heading text-xl text-text-primary">{isArabic ? "الخبرة العملية" : "Work Experience"}</h2>
             {experiences.length > 0 ? (
               <ol className="mt-4 space-y-4 text-sm text-text-secondary">
@@ -473,7 +473,7 @@ export default function CandidateProfilePage() {
             )}
           </section>
 
-          <section className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+          <section className="rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
             <h2 className="font-heading text-xl text-text-primary">{isArabic ? "التعليم" : "Education"}</h2>
             {educationEntries.length > 0 ? (
               <ol className="mt-4 space-y-4 text-sm text-text-secondary">
@@ -493,7 +493,7 @@ export default function CandidateProfilePage() {
           </section>
         </div>
 
-        <section className="mt-8 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+        <section className="mt-8 rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
           <h2 className="font-heading text-xl text-text-primary">{isArabic ? "الشهادات والدبلومات" : "Certificates & Diplomas"}</h2>
           {certificates.length > 0 || certificateVersions.length > 0 ? (
             <ul className="mt-4 space-y-3 text-sm text-text-secondary">
@@ -518,7 +518,7 @@ export default function CandidateProfilePage() {
           )}
         </section>
 
-        <section className="mt-8 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+        <section className="mt-8 rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
           <h2 className="font-heading text-xl text-text-primary">{isArabic ? "ملاحظات التحقق" : "Verification Notes"}</h2>
           {verificationCase?.candidate_message ? (
             <p className="mt-3 text-sm text-text-secondary">{verificationCase.candidate_message}</p>

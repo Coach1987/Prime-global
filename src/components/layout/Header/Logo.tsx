@@ -25,7 +25,7 @@ export function Logo({ scrolled }: LogoProps) {
           priority
           quality={100}
           sizes="210px"
-          className="object-contain object-left-center drop-shadow-[0_0_18px_rgb(var(--pg-glow-rgb,89_166_255)/calc(0.28*var(--pg-glow-gain,1)))] transition-transform duration-500 group-hover:scale-[1.02]"
+          className="object-contain object-left-center drop-shadow-[0_0_18px_rgba(89,166,255,0.28)] transition-transform duration-500 group-hover:scale-[1.02]"
         />
       </span>
 
@@ -42,7 +42,7 @@ export function Logo({ scrolled }: LogoProps) {
           fill
           priority
           sizes="(max-width: 430px) 214px, 248px"
-          className="object-contain object-left-center drop-shadow-[0_0_18px_rgb(var(--pg-glow-rgb,89_166_255)/calc(0.28*var(--pg-glow-gain,1)))] transition-transform duration-500 group-hover:scale-[1.02]"
+          className="object-contain object-left-center drop-shadow-[0_0_18px_rgba(89,166,255,0.28)] transition-transform duration-500 group-hover:scale-[1.02]"
         />
       </span>
     </Link>

@@ -13,8 +13,8 @@ export const PrimeInput = forwardRef<HTMLInputElement, InputHTMLAttributes<HTMLI
     <input
       ref={ref}
       className={cn(
-        "w-full rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35))] px-4 py-3 text-slate-100 placeholder:text-slate-500",
-        "transition focus:border-blue-300/60 focus:shadow-[0_0_0_1px_rgb(var(--pg-glow-rgb,126_192_255)/calc(0.4*var(--pg-glow-gain,1))),0_0_18px_rgb(var(--pg-glow-rgb,65_140_238)/calc(0.35*var(--pg-glow-gain,1)))] focus:outline-none",
+        "w-full rounded-2xl border border-blue-200/20 bg-[#061123] px-4 py-3 text-slate-100 placeholder:text-slate-500",
+        "transition focus:border-blue-300/60 focus:shadow-[0_0_0_1px_rgba(126,192,255,0.4),0_0_18px_rgba(65,140,238,0.35)] focus:outline-none",
         className
       )}
       {...props}
@@ -30,8 +30,8 @@ export const PrimeTextarea = forwardRef<HTMLTextAreaElement, TextareaHTMLAttribu
     <textarea
       ref={ref}
       className={cn(
-        "w-full rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35))] px-4 py-3 text-slate-100 placeholder:text-slate-500",
-        "transition focus:border-blue-300/60 focus:shadow-[0_0_0_1px_rgb(var(--pg-glow-rgb,126_192_255)/calc(0.4*var(--pg-glow-gain,1))),0_0_18px_rgb(var(--pg-glow-rgb,65_140_238)/calc(0.35*var(--pg-glow-gain,1)))] focus:outline-none",
+        "w-full rounded-2xl border border-blue-200/20 bg-[#061123] px-4 py-3 text-slate-100 placeholder:text-slate-500",
+        "transition focus:border-blue-300/60 focus:shadow-[0_0_0_1px_rgba(126,192,255,0.4),0_0_18px_rgba(65,140,238,0.35)] focus:outline-none",
         className
       )}
       {...props}
@@ -47,8 +47,8 @@ export const PrimeSelect = forwardRef<HTMLSelectElement, SelectHTMLAttributes<HT
     <select
       ref={ref}
       className={cn(
-        "w-full rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35))] px-4 py-3 text-slate-100",
-        "transition focus:border-blue-300/60 focus:shadow-[0_0_0_1px_rgb(var(--pg-glow-rgb,126_192_255)/calc(0.4*var(--pg-glow-gain,1))),0_0_18px_rgb(var(--pg-glow-rgb,65_140_238)/calc(0.35*var(--pg-glow-gain,1)))] focus:outline-none",
+        "w-full rounded-2xl border border-blue-200/20 bg-[#061123] px-4 py-3 text-slate-100",
+        "transition focus:border-blue-300/60 focus:shadow-[0_0_0_1px_rgba(126,192,255,0.4),0_0_18px_rgba(65,140,238,0.35)] focus:outline-none",
         className
       )}
       {...props}
@@ -61,7 +61,7 @@ export function PrimeCheckbox({ className, ...props }: InputHTMLAttributes<HTMLI
     <input
       type="checkbox"
       className={cn(
-        "mt-1 h-4 w-4 rounded border border-blue-200/35 bg-[rgb(var(--pg-surface-rgb,6_17_35))] text-blue-300",
+        "mt-1 h-4 w-4 rounded border border-blue-200/35 bg-[#061123] text-blue-300",
         "focus:ring-2 focus:ring-blue-300/60 focus:ring-offset-0",
         className
       )}

@@ -76,9 +76,9 @@ function TourPointer({ rect, action, isMobile, reducedMotion }: { rect: TargetRe
       aria-hidden="true"
     >
       {isMobile ? (
-        <span className="relative block h-7 w-7 rounded-full border-2 border-[#fff] bg-blue-400/35 shadow-[0_0_0_7px_rgb(var(--pg-glow-rgb,77_163_255)/calc(0.16*var(--pg-glow-gain,1))),0_6px_22px_rgb(var(--pg-glow-rgb,20_98_190)/calc(0.55*var(--pg-glow-gain,1)))]" />
+        <span className="relative block h-7 w-7 rounded-full border-2 border-white bg-blue-400/35 shadow-[0_0_0_7px_rgba(77,163,255,0.16),0_6px_22px_rgba(20,98,190,0.55)]" />
       ) : (
-        <span className="block h-7 w-5 -rotate-12 bg-[#fff] shadow-[0_3px_7px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.5*var(--pg-shadow-gain,1)))] [clip-path:polygon(0_0,0_100%,29%_72%,48%_100%,64%_91%,45%_63%,78%_60%)]" />
+        <span className="block h-7 w-5 -rotate-12 bg-white shadow-[0_3px_7px_rgba(0,0,0,0.5)] [clip-path:polygon(0_0,0_100%,29%_72%,48%_100%,64%_91%,45%_63%,78%_60%)]" />
       )}
       {(action?.kind === "click" || action?.kind === "select") ? <motion.span className="absolute h-9 w-9 rounded-full border border-blue-200" initial={{ opacity: 0.7, scale: 0.3 }} animate={{ opacity: 0, scale: 1.6 }} transition={{ delay: 0.9, duration: 0.55 }} /> : null}
     </motion.div>
@@ -93,7 +93,7 @@ function DemoFieldValue({ action, rect, elapsedMs, isArabic }: { action?: Employ
   return (
     <div
       data-testid="demo-field-value"
-      className="pointer-events-none fixed z-[103] flex items-center overflow-hidden rounded-md border border-blue-200/70 bg-[rgb(var(--pg-surface-rgb,8_23_43))] px-3 text-sm text-white shadow-[inset_0_0_18px_rgb(var(--pg-glow-rgb,54_139_239)/calc(0.18*var(--pg-glow-gain,1))),0_0_22px_rgb(var(--pg-glow-rgb,65_151_247)/calc(0.28*var(--pg-glow-gain,1)))]"
+      className="pointer-events-none fixed z-[103] flex items-center overflow-hidden rounded-md border border-blue-200/70 bg-[#08172b] px-3 text-sm text-white shadow-[inset_0_0_18px_rgba(54,139,239,0.18),0_0_22px_rgba(65,151,247,0.28)]"
       style={{ top: rect.top, left: rect.left, width: rect.width, height: rect.height, direction: isArabic ? "rtl" : "ltr" }}
       aria-hidden="true"
     >
@@ -112,7 +112,7 @@ function DemoStatus({ actionId, isArabic }: { actionId?: string; isArabic: boole
     <div data-testid="demo-status-transition" className="mt-4 grid gap-2" aria-live="polite">
       {stages.map((stage, index) => (
         <motion.div key={stage.id} className={`flex items-center gap-3 rounded-md border px-3 py-2 text-xs ${index <= activeIndex ? "border-blue-300/45 bg-blue-300/10 text-white" : "border-white/10 text-slate-500"}`} animate={{ opacity: index <= activeIndex ? 1 : 0.55 }}>
-          <span className={`grid h-5 w-5 place-items-center rounded-full ${index < activeIndex ? "bg-emerald-400 text-[rgb(var(--pg-on-accent-rgb,3_16_31))]" : index === activeIndex ? "bg-blue-400 text-[rgb(var(--pg-on-accent-rgb,3_16_31))]" : "bg-white/10"}`}>{index < activeIndex ? "✓" : index + 1}</span>
+          <span className={`grid h-5 w-5 place-items-center rounded-full ${index < activeIndex ? "bg-emerald-400 text-[#03101f]" : index === activeIndex ? "bg-blue-400 text-[#03101f]" : "bg-white/10"}`}>{index < activeIndex ? "✓" : index + 1}</span>
           {stage.label}
         </motion.div>
       ))}
@@ -123,7 +123,7 @@ function DemoStatus({ actionId, isArabic }: { actionId?: string; isArabic: boole
 function ApprovedWorkspacePreview({ isArabic }: { isArabic: boolean }) {
   const items = isArabic ? ["تم اعتماد الشركة", "إنشاء الوظائف", "إدارة التوظيف", "مساحة عمل آمنة"] : ["Company approved", "Create jobs", "Manage recruitment", "Secure workspace"];
   return (
-    <motion.div data-testid="approved-workspace-preview" className="mt-4 overflow-hidden rounded-md border border-blue-200/25 bg-[rgb(var(--pg-surface-rgb,4_16_31))]" initial={{ opacity: 0, scale: 0.98 }} animate={{ opacity: 1, scale: 1 }}>
+    <motion.div data-testid="approved-workspace-preview" className="mt-4 overflow-hidden rounded-md border border-blue-200/25 bg-[#04101f]" initial={{ opacity: 0, scale: 0.98 }} animate={{ opacity: 1, scale: 1 }}>
       <div className="flex items-center justify-between border-b border-white/10 px-4 py-3">
         <span className="text-xs font-bold uppercase text-blue-200">Prime Global</span>
         <span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_12px_rgba(52,211,153,0.8)]" />
@@ -153,7 +153,7 @@ function TourControls({
   const t = useTranslations("employerGuidedTour.controls");
   return (
     <div className="mt-5 flex flex-wrap items-center gap-2">
-      <button type="button" onClick={onNext} className="min-h-11 rounded-md bg-blue-400 px-5 text-sm font-bold text-[rgb(var(--pg-on-accent-rgb,3_16_31))] focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
+      <button type="button" onClick={onNext} className="min-h-11 rounded-md bg-blue-400 px-5 text-sm font-bold text-[#03101f] focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
         {isLast ? t("finish") : t("next")}
       </button>
       <button type="button" onClick={onBack} disabled={isFirst} className="min-h-11 rounded-md border border-white/25 px-4 text-sm font-semibold text-white disabled:cursor-not-allowed disabled:opacity-35 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-300">
@@ -361,7 +361,7 @@ export function EmployerGuidedTour({
       <AnimatePresence>
         {chooserOpen ? (
           <motion.div className="fixed inset-0 z-[110] grid place-items-center bg-[#020711]/80 px-4 backdrop-blur-sm" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-            <motion.section role="dialog" aria-modal="true" aria-labelledby="tour-chooser-title" className="w-full max-w-lg rounded-lg border border-blue-300/30 bg-[rgb(var(--pg-surface-rgb,7_20_40))] p-6 text-white shadow-[0_24px_80px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.55*var(--pg-shadow-gain,1)))]" initial={{ y: reducedMotion ? 0 : 18, opacity: 0 }} animate={{ y: 0, opacity: 1 }}>
+            <motion.section role="dialog" aria-modal="true" aria-labelledby="tour-chooser-title" className="w-full max-w-lg rounded-lg border border-blue-300/30 bg-[#071428] p-6 text-white shadow-[0_24px_80px_rgba(0,0,0,0.55)]" initial={{ y: reducedMotion ? 0 : 18, opacity: 0 }} animate={{ y: 0, opacity: 1 }}>
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <p className="text-xs font-bold uppercase text-blue-300">Prime Global</p>
@@ -371,7 +371,7 @@ export function EmployerGuidedTour({
                 <button type="button" onClick={() => setChooserOpen(false)} className="grid h-11 w-11 shrink-0 place-items-center text-2xl text-slate-300 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-300" aria-label={t("controls.close")}>×</button>
               </div>
               <div className="mt-6 grid gap-3 sm:grid-cols-2">
-                <button type="button" onClick={() => beginTour("interactive")} className="min-h-14 rounded-md bg-blue-400 px-4 text-sm font-bold text-[rgb(var(--pg-on-accent-rgb,3_16_31))] focus:outline-none focus-visible:ring-2 focus-visible:ring-white">{t("chooser.interactive")}</button>
+                <button type="button" onClick={() => beginTour("interactive")} className="min-h-14 rounded-md bg-blue-400 px-4 text-sm font-bold text-[#03101f] focus:outline-none focus-visible:ring-2 focus-visible:ring-white">{t("chooser.interactive")}</button>
                 <button type="button" onClick={() => beginTour("demo")} className="min-h-14 rounded-md border border-gold/60 px-4 text-sm font-bold text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold">{t("chooser.demo")}</button>
               </div>
               <p className="mt-4 text-xs leading-5 text-slate-400">{t("chooser.safety")}</p>
@@ -392,7 +392,7 @@ export function EmployerGuidedTour({
               role="dialog"
               aria-live="polite"
               aria-label={t(step.titleKey)}
-              className={`pointer-events-auto fixed inset-x-3 bottom-3 z-[105] mx-auto max-h-[42vh] w-auto max-w-sm overflow-y-auto rounded-lg border border-blue-300/35 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.95)] p-4 text-white shadow-[0_18px_54px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.48*var(--pg-shadow-gain,1)))] backdrop-blur-md md:inset-x-auto md:w-[340px] ${cardPosition}`}
+              className={`pointer-events-auto fixed inset-x-3 bottom-3 z-[105] mx-auto max-h-[42vh] w-auto max-w-sm overflow-y-auto rounded-lg border border-blue-300/35 bg-[#071428]/95 p-4 text-white shadow-[0_18px_54px_rgba(0,0,0,0.48)] backdrop-blur-md md:inset-x-auto md:w-[340px] ${cardPosition}`}
               initial={{ opacity: 0, y: reducedMotion ? 0 : 18 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0 }}
@@ -420,7 +420,7 @@ export function EmployerGuidedTour({
               </div>
               {session.mode === "demo" ? (
                 <div className="mt-4 flex flex-wrap items-center gap-2">
-                  <button type="button" onClick={() => setPaused((value) => !value)} className="min-h-10 rounded-md bg-blue-400 px-4 text-xs font-bold text-[rgb(var(--pg-on-accent-rgb,3_16_31))] focus:outline-none focus-visible:ring-2 focus-visible:ring-white">{paused ? t("controls.resume") : t("controls.pause")}</button>
+                  <button type="button" onClick={() => setPaused((value) => !value)} className="min-h-10 rounded-md bg-blue-400 px-4 text-xs font-bold text-[#03101f] focus:outline-none focus-visible:ring-2 focus-visible:ring-white">{paused ? t("controls.resume") : t("controls.pause")}</button>
                   <button type="button" onClick={() => moveTo(session.stepIndex - 1)} disabled={session.stepIndex === 0} className="min-h-10 px-2 text-xs font-semibold text-slate-200 disabled:opacity-35 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-300">{t("controls.previous")}</button>
                   <button type="button" onClick={nextStep} className="min-h-10 px-2 text-xs font-semibold text-slate-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-300">{t("controls.next")}</button>
                   <button type="button" onClick={() => closeTour("tour_skipped")} className="ms-auto min-h-10 px-2 text-xs font-semibold text-slate-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-300">{t("controls.exit")}</button>
@@ -432,7 +432,7 @@ export function EmployerGuidedTour({
       </AnimatePresence>
 
       {!session.active && session.completed ? (
-        <button type="button" onClick={replayTour} className="fixed bottom-5 end-5 z-40 min-h-11 rounded-md border border-blue-300/40 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.95)] px-4 text-sm font-semibold text-blue-200 shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-300">
+        <button type="button" onClick={replayTour} className="fixed bottom-5 end-5 z-40 min-h-11 rounded-md border border-blue-300/40 bg-[#071428]/95 px-4 text-sm font-semibold text-blue-200 shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-300">
           {t("controls.replay")}
         </button>
       ) : null}

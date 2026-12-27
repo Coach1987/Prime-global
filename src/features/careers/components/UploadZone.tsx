@@ -12,7 +12,7 @@ export function UploadZone({ onSelect }: UploadZoneProps) {
   const inputRef = useRef<HTMLInputElement>(null);
 
   return (
-    <div className="rounded-2xl border border-dashed border-blue-300/35 bg-[rgb(var(--pg-surface-rgb,16_29_49)/0.6)] p-5">
+    <div className="rounded-2xl border border-dashed border-blue-300/35 bg-[#101d31]/60 p-5">
       <input
         ref={inputRef}
         type="file"

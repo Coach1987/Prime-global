@@ -48,7 +48,7 @@ export function ThemeToggle({ variant = "segmented", showLabels = false, classNa
         aria-label={label}
         title={label}
         className={cn(
-          "inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-text-secondary transition-colors duration-200 hover:text-text-primary",
+          "pg-panel-pill inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-text-secondary transition-colors duration-200 hover:text-text-primary",
           className
         )}
       >
@@ -61,7 +61,7 @@ export function ThemeToggle({ variant = "segmented", showLabels = false, classNa
     <div
       role="group"
       aria-label={t("label")}
-      className={cn("inline-flex items-center rounded-full border border-white/[0.08] bg-white/[0.03] p-0.5", className)}
+      className={cn("pg-panel-pill inline-flex items-center rounded-full border border-white/[0.08] bg-white/[0.03] p-0.5", className)}
     >
       {OPTIONS.map(({ value, Icon }) => (
         <button

@@ -831,7 +831,7 @@ export default function CandidateOnboardingPage() {
   if (loading) {
     return (
       <main className="mx-auto w-full max-w-[820px] px-4 pb-20 pt-[124px] sm:px-6 md:px-8">
-        <section className="rounded-3xl border border-blue-200/20 bg-[var(--pg-card-bg)] p-8 text-sm text-text-secondary backdrop-blur-xl">
+        <section className="rounded-3xl border border-blue-200/20 bg-[#081223]/82 p-8 text-sm text-text-secondary backdrop-blur-xl">
           {isArabic ? "جارٍ تحميل الإعداد الأولي..." : "Loading onboarding..."}
         </section>
       </main>
@@ -861,7 +861,7 @@ export default function CandidateOnboardingPage() {
 
     return (
       <main className="mx-auto w-full max-w-[820px] px-4 pb-20 pt-[124px] sm:px-6 md:px-8">
-        <section className="rounded-3xl border border-blue-200/20 bg-[var(--pg-card-bg)] p-8 backdrop-blur-xl">
+        <section className="rounded-3xl border border-blue-200/20 bg-[#081223]/82 p-8 backdrop-blur-xl">
           <h1 className="font-heading text-3xl text-text-primary">{isArabic ? "الدخول مطلوب" : "Sign in required"}</h1>
           <p className="mt-3 text-sm text-text-secondary">{error ?? (isArabic ? "يجب تسجيل الدخول أولاً للوصول إلى إعداد الملف الشخصي." : "You need to sign in before continuing to onboarding.")}</p>
           {isEmployerBlocked ? (
@@ -907,11 +907,11 @@ export default function CandidateOnboardingPage() {
           </div>
         ) : null}
 
-        <div className="mt-4 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+        <div className="mt-4 rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
           <h2 className="font-heading text-xl text-text-primary">{tDoc("panel.title")}</h2>
           <p className="mt-2 text-sm text-text-secondary">{tDoc("panel.subtitle")}</p>
 
-          <div className="mt-3 rounded-xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,8_18_35)/0.7)] px-4 py-3 text-sm text-text-secondary">
+          <div className="mt-3 rounded-xl border border-blue-200/20 bg-[#081223]/70 px-4 py-3 text-sm text-text-secondary">
             <p className="font-medium text-text-primary">{tDoc("panel.currentStatus")}</p>
             <p className="mt-1">{statusLabel(latestCase?.status ?? "pending_manual_review")}</p>
             {latestCase?.candidate_message ? <p className="mt-2 text-amber-100">{latestCase.candidate_message}</p> : null}
@@ -926,7 +926,7 @@ export default function CandidateOnboardingPage() {
           {verificationTimeline?.versions?.length ? (
             <div className="mt-4 space-y-2">
               {verificationTimeline.versions.slice(0, 5).map((version) => (
-                <div key={version.id} className="rounded-xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,8_18_35)/0.7)] px-4 py-3 text-sm text-text-secondary">
+                <div key={version.id} className="rounded-xl border border-blue-200/20 bg-[#081223]/70 px-4 py-3 text-sm text-text-secondary">
                   <p className="font-medium text-text-primary">
                     {localizeDocumentType(version.document_type, uiLocale)} v{version.version_number}
                   </p>
@@ -938,7 +938,7 @@ export default function CandidateOnboardingPage() {
           ) : null}
         </div>
 
-        <div className="mt-6 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+        <div className="mt-6 rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
           <p className="text-sm text-text-secondary">
             {isArabic ? "نسبة اكتمال الملف" : "Profile completion"}: <span className="font-semibold text-slate-100">{completion?.completionPercent ?? 0}%</span>
           </p>
@@ -1237,7 +1237,7 @@ export default function CandidateOnboardingPage() {
             </PrimeLabel>
           </div>
 
-          <label className="flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.75)] px-4 py-3 text-sm text-text-secondary">
+          <label className="flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[#071428]/75 px-4 py-3 text-sm text-text-secondary">
             <PrimeCheckbox type="checkbox" checked={form.jobAlertsEnabled} onChange={(event) => setForm((prev) => ({ ...prev, jobAlertsEnabled: event.target.checked }))} />
             <span>{isArabic ? "تفعيل تنبيهات الوظائف المناسبة لملفي." : "Enable matching job alerts."}</span>
           </label>

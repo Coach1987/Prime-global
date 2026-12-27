@@ -221,7 +221,7 @@ export function EmployerPortalShell({ locale, children }: EmployerPortalShellPro
 
             <div
               role="menu"
-              className={`absolute end-0 top-12 flex w-64 flex-col gap-2 rounded-2xl border border-gold/20 bg-[var(--pg-popover-bg)] md:bg-bg-primary p-3 shadow-[0_20px_40px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.45*var(--pg-shadow-gain,1)))] transition-opacity duration-150 ${menuOpen ? "visible opacity-100" : "pointer-events-none invisible opacity-0"}`}
+              className={`absolute end-0 top-12 flex w-64 flex-col gap-2 rounded-2xl border border-gold/20 bg-[var(--pg-popover-bg)] md:bg-bg-primary p-3 shadow-[0_20px_40px_rgba(0,0,0,0.45)] transition-opacity duration-150 ${menuOpen ? "visible opacity-100" : "pointer-events-none invisible opacity-0"}`}
             >
               <p className="px-2 pb-1 text-[11px] uppercase tracking-[0.14em] text-gold">{verificationLabel}</p>
               {availableNavItems.map((item) => (

@@ -337,7 +337,7 @@ export function PublicJobsSearchPage() {
 
   return (
     <main className="mx-auto w-full max-w-[1260px] px-4 pb-20 pt-[124px] sm:px-6 md:px-8">
-      <section className="rounded-3xl border border-gold/20 bg-bg-secondary/80 p-6 backdrop-blur-xl md:p-10">
+      <section className="pg-panel-surface rounded-3xl border border-gold/20 bg-bg-secondary/80 p-6 backdrop-blur-xl md:p-10">
         <div className={isArabic ? "text-right" : "text-left"}>
           <h1 className="font-heading text-4xl text-text-primary">{copy.title}</h1>
           <p className="mt-3 text-sm text-text-secondary">{copy.description}</p>
@@ -424,7 +424,7 @@ export function PublicJobsSearchPage() {
           </div>
         </form>
 
-        <section className="mt-8 rounded-2xl border border-blue-300/25 bg-[rgb(var(--pg-surface-rgb,11_29_53)/0.45)] p-5" aria-label={discoveryTitle}>
+        <section className="mt-8 rounded-2xl border border-blue-300/25 bg-[#0b1d35]/45 p-5" aria-label={discoveryTitle}>
           <h2 className="font-heading text-2xl text-text-primary">{discoveryTitle}</h2>
 
           {discoveryLoading ? <p className="mt-3 text-sm text-text-secondary">{copy.loading}</p> : null}

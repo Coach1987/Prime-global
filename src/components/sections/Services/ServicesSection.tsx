@@ -43,7 +43,7 @@ export function ServicesSection() {
           className="mx-auto mt-8 flex max-w-md items-center gap-4"
         >
           <span className="h-px flex-1 bg-gradient-to-r from-transparent to-blue-400/35" />
-          <span className="h-1.5 w-1.5 rounded-full bg-blue-300 shadow-[0_0_12px_rgb(var(--pg-glow-rgb,125_211_252)/calc(0.8*var(--pg-glow-gain,1)))]" />
+          <span className="h-1.5 w-1.5 rounded-full bg-blue-300 shadow-[0_0_12px_rgba(125,211,252,0.8)]" />
           <span className="h-px flex-1 bg-gradient-to-l from-transparent to-blue-400/35" />
         </div>
 

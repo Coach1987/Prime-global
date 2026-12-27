@@ -757,7 +757,7 @@ export default function CandidateSettingsPage() {
         </div>
 
         <form className="mt-8 space-y-7" onSubmit={onSubmit} noValidate>
-          <section className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+          <section className="rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
             <h2 className="font-heading text-xl text-text-primary">{isArabic ? "صورة الملف الشخصي" : "Profile Photo"}</h2>
             <p className="mt-2 text-sm text-text-secondary">
               {isArabic
@@ -766,7 +766,7 @@ export default function CandidateSettingsPage() {
             </p>
 
             <div className="mt-4 flex flex-col gap-5 md:flex-row md:items-start">
-              <div className="h-24 w-24 overflow-hidden rounded-full border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,13_29_56))]">
+              <div className="h-24 w-24 overflow-hidden rounded-full border border-blue-200/20 bg-[#0d1d38]">
                 {hasProfilePhoto && !photoRemoveRequested ? (
                   <img
                     src={`/api/candidates/profile-photo/content?v=${profilePhotoVersion}`}
@@ -805,7 +805,7 @@ export default function CandidateSettingsPage() {
                   <span className="mb-2 block">{isArabic ? "خصوصية الصورة" : "Photo Visibility"}</span>
                   <select
                     value={profilePhotoVisibility}
-                    className="w-full rounded-xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35))] px-3 py-2 text-sm text-text-primary"
+                    className="w-full rounded-xl border border-blue-200/20 bg-[#061123] px-3 py-2 text-sm text-text-primary"
                     onChange={(event) => {
                       setProfilePhotoVisibility(event.target.value === "employer_profile" ? "employer_profile" : "private");
                       clearFieldError("profilePhotoVisibility");
@@ -842,7 +842,7 @@ export default function CandidateSettingsPage() {
             </div>
           </section>
 
-          <section className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+          <section className="rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
             <h2 className="font-heading text-xl text-text-primary">{isArabic ? "المعلومات الشخصية" : "Personal Information"}</h2>
             <div className="mt-4 grid gap-5 sm:grid-cols-2">
               <PrimeLabel>
@@ -951,7 +951,7 @@ export default function CandidateSettingsPage() {
             </div>
           </section>
 
-          <section className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+          <section className="rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
             <h2 className="font-heading text-xl text-text-primary">{isArabic ? "الملف المهني" : "Professional Profile"}</h2>
 
             <PrimeLabel className="mt-4">
@@ -1066,10 +1066,10 @@ export default function CandidateSettingsPage() {
             </div>
           </section>
 
-          <section className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+          <section className="rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
             <h2 className="font-heading text-xl text-text-primary">{isArabic ? "السيرة الذاتية والوثائق" : "CV & Documents"}</h2>
 
-            <div className="mt-4 rounded-xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35)/0.8)] p-4">
+            <div className="mt-4 rounded-xl border border-blue-200/20 bg-[#061123]/80 p-4">
               <p className="text-sm text-text-secondary">{isArabic ? "السيرة الذاتية الحالية" : "Current CV"}</p>
               <p className="mt-1 text-sm text-text-primary" dir="ltr">{currentCv?.filename ?? (isArabic ? "لا توجد سيرة ذاتية مرفوعة" : "No CV uploaded yet")}</p>
               <p className="mt-1 text-xs text-text-tertiary">
@@ -1099,7 +1099,7 @@ export default function CandidateSettingsPage() {
               {fieldErrors.cv ? <p id="settings-cv-error" className="mt-2 text-xs text-red-300">{fieldErrors.cv}</p> : null}
             </PrimeLabel>
 
-            <div className="mt-6 rounded-xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35)/0.8)] p-4">
+            <div className="mt-6 rounded-xl border border-blue-200/20 bg-[#061123]/80 p-4">
               <p className="text-sm text-text-secondary">{isArabic ? "الشهادات الحالية" : "Current certificates"}</p>
               <ul className="mt-2 space-y-2 text-sm text-text-primary">
                 {shownCertificateItems.length > 0 ? (
@@ -1144,13 +1144,13 @@ export default function CandidateSettingsPage() {
           </section>
 
           <AppearanceSettings
-            className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5"
+            className="rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5"
             headingClassName="font-heading text-xl text-text-primary"
           />
 
-          <section className="rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/0.8)] p-5">
+          <section className="rounded-2xl border border-blue-200/20 bg-[#071428]/80 p-5">
             <h2 className="font-heading text-xl text-text-primary">{isArabic ? "الحساب" : "Account"}</h2>
-            <label className="mt-3 flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,6_17_35)/0.7)] px-4 py-3 text-sm text-text-secondary">
+            <label className="mt-3 flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[#061123]/70 px-4 py-3 text-sm text-text-secondary">
               <PrimeCheckbox type="checkbox" checked readOnly />
               <span>
                 {isArabic

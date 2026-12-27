@@ -25,7 +25,7 @@ export function TestimonialsSection() {
   const swiperRef = useRef<SwiperInstance | null>(null);
 
   return (
-    <section className="relative overflow-hidden bg-bg-secondary py-16 md:py-32">
+    <section className="relative overflow-hidden bg-[var(--pg-section-bg,#10151d)] py-16 md:py-32">
       <div className="mx-auto max-w-[1280px] px-5 md:px-8">
         <SectionHeading eyebrow={t("eyebrow")} title={t("title")} description={t("description")} />
 

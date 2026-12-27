@@ -40,7 +40,7 @@ export async function ContactSection() {
           className="mx-auto mt-10 flex max-w-md items-center gap-4"
         >
           <span className="h-px flex-1 bg-gradient-to-r from-transparent to-blue-400/30" />
-          <span className="h-2 w-2 rounded-full bg-blue-300 shadow-[0_0_14px_rgb(var(--pg-glow-rgb,120_190_255)/calc(0.9*var(--pg-glow-gain,1)))]" />
+          <span className="h-2 w-2 rounded-full bg-blue-300 shadow-[0_0_14px_rgba(120,190,255,.9)]" />
           <span className="h-px flex-1 bg-gradient-to-l from-transparent to-blue-400/30" />
         </div>
 
@@ -49,7 +49,7 @@ export async function ContactSection() {
           <ContactForm />
         </div>
 
-        <div data-home-reveal="supporting" className="mt-10 overflow-hidden rounded-[28px] border border-white/10 bg-[linear-gradient(180deg,rgb(var(--pg-surface-rgb,8_18_35)/0.74),rgb(var(--pg-surface-rgb,8_18_35)/0.48))] shadow-[0_30px_80px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.35*var(--pg-shadow-gain,1)))] backdrop-blur-[4px]">
+        <div data-home-reveal="supporting" className="pg-panel-glass mt-10 overflow-hidden rounded-[28px] border border-white/10 bg-[linear-gradient(180deg,rgba(8,18,35,0.74),rgba(8,18,35,0.48))] shadow-[0_30px_80px_rgba(0,0,0,.35)] backdrop-blur-[4px]">
           <ContactMap />
         </div>
       </div>

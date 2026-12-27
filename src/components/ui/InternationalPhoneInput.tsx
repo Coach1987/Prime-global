@@ -65,7 +65,7 @@ export function InternationalPhoneInput({
             const normalized = normalizeToE164(value, nextCode);
             onChange(value, normalized);
           }}
-          className={`w-full rounded-2xl border bg-[rgb(var(--pg-surface-rgb,6_17_35))] px-3 py-3 text-slate-100 focus:outline-none ${
+          className={`w-full rounded-2xl border bg-[#061123] px-3 py-3 text-slate-100 focus:outline-none ${
             selectClassName ?? "border-blue-200/20 focus:border-blue-300/60"
           }`}
           aria-invalid={ariaInvalid}

@@ -313,7 +313,7 @@ export function ConversationDetail({
   if (loading || !hasSession || !isAuthorized || !data) {
     return (
       <main className="mx-auto w-full max-w-[1180px] px-4 pb-20 pt-[124px] sm:px-6 md:px-8">
-        <section className="rounded-3xl border border-blue-200/20 bg-[var(--pg-card-bg)] p-7 text-sm text-text-secondary backdrop-blur-xl md:p-10">
+        <section className="rounded-3xl border border-blue-200/20 bg-[#081223]/82 p-7 text-sm text-text-secondary backdrop-blur-xl md:p-10">
           {error ?? (locale === "ar" ? "جارٍ تحميل المحادثة..." : "Loading conversation...")}
         </section>
       </main>

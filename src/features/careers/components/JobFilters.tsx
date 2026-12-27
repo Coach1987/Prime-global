@@ -30,7 +30,7 @@ function FilterSelect({
         id={id}
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="w-full rounded-xl border border-white/15 bg-[rgb(var(--pg-surface-rgb,15_26_44))] px-3 py-3 text-sm text-white focus:border-blue-300/50 focus:outline-none"
+        className="w-full rounded-xl border border-white/15 bg-[#0f1a2c] px-3 py-3 text-sm text-white focus:border-blue-300/50 focus:outline-none"
       >
         {options.map((option) => (
           <option key={option.value} value={option.value}>
