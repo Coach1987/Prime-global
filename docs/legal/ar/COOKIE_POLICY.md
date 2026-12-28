@@ -37,7 +37,7 @@
 قد تُحدَّث السياسة لتعكس تغييرات قانونية أو تقنية.
 
 ## 9. التواصل
-استفسارات التتبع والكوكيز: [privacy@primeglobal.tn](mailto:privacy@primeglobal.tn)
+استفسارات التتبع والكوكيز: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## مستندات قانونية ذات صلة
 - [سياسة الخصوصية](PRIVACY_POLICY.md)

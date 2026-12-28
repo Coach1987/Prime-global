@@ -42,8 +42,8 @@
 قد تتغير هذه السياسة مع تطور قنوات الدفع والخدمات والمتطلبات التنظيمية.
 
 ## 11. التواصل
-الفوترة والعقود: [finance@primeglobal.tn](mailto:finance@primeglobal.tn)  
-التصعيد القانوني: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+الفوترة والعقود: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)  
+التصعيد القانوني: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## مستندات قانونية ذات صلة
 - [شروط الاستخدام](TERMS_OF_SERVICE.md)

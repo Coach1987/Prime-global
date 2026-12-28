@@ -46,7 +46,7 @@
 تهدف هذه السياسة للتوافق مع أطر الخصوصية والتوظيف والحوكمة التقنية ذات الصلة.
 
 ## 11. التواصل
-استفسارات الحوكمة: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+استفسارات الحوكمة: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## مستندات قانونية ذات صلة
 - [شروط الاستخدام](TERMS_OF_SERVICE.md)

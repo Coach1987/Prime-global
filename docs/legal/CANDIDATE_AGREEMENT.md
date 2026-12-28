@@ -84,7 +84,7 @@ platform terms and relevant jurisdictional requirements.
 
 ## 12. Contact
 
-Candidate support and privacy requests: [privacy@primeglobal.tn](mailto:privacy@primeglobal.tn)
+Candidate support and privacy requests: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## Related Legal Documents
 

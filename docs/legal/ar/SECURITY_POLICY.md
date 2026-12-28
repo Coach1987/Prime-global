@@ -44,7 +44,7 @@
 تُراجع هذه السياسة دوريًا لتعكس التهديدات الجديدة والتغيرات المعمارية والتنظيمية.
 
 ## 10. التواصل
-الإبلاغ الأمني واستفسارات الثقة: [security@primeglobal.tn](mailto:security@primeglobal.tn)
+الإبلاغ الأمني واستفسارات الثقة: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## مستندات قانونية ذات صلة
 - [سياسة الخصوصية](PRIVACY_POLICY.md)

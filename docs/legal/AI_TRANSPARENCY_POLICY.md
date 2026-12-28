@@ -76,7 +76,7 @@ qualified counsel.
 
 ## 11. Contact
 
-AI governance and assurance inquiries: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+AI governance and assurance inquiries: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## Related Legal Documents
 

@@ -56,8 +56,8 @@
 
 ## 13. التواصل
 عمليات حماية البيانات:  
-[privacy@primeglobal.tn](mailto:privacy@primeglobal.tn)  
-المسائل التعاقدية: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+[owner@primeglobal.pro](mailto:owner@primeglobal.pro)  
+المسائل التعاقدية: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## مستندات قانونية ذات صلة
 - [سياسة الخصوصية](PRIVACY_POLICY.md)

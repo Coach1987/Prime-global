@@ -66,7 +66,7 @@ rights and obligations are governed by signed agreements and applicable law.
 
 ## 7. Contact
 
-Trust and governance inquiries: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+Trust and governance inquiries: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## Related Legal Documents
 

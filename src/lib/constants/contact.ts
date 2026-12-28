@@ -2,8 +2,8 @@ export const CONTACT_INFO = {
   whatsappNumber: "0021628634007",
   /** E.164-ish digits only, for the wa.me link (no leading +). */
   whatsappDigits: "21628634007",
-  email: "info@primeglobal.tn",
-  website: "www.primeglobal.tn",
+  email: "owner@primeglobal.pro",
+  website: "www.primeglobal.pro",
   location: "Sousse, Tunisia",
   /**
    * Approximate coordinates for Sousse, Tunisia — the brochure gives no

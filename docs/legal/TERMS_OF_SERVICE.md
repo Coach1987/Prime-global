@@ -159,7 +159,7 @@ contract addenda.
 
 ## 19. Contact
 
-Legal and compliance inquiries: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+Legal and compliance inquiries: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## Related Legal Documents
 

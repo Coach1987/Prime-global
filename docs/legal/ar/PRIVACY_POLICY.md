@@ -66,8 +66,8 @@
 
 ## 15. التواصل
 طلبات الخصوصية:  
-[privacy@primeglobal.tn](mailto:privacy@primeglobal.tn)  
-التواصل القانوني: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+[owner@primeglobal.pro](mailto:owner@primeglobal.pro)  
+التواصل القانوني: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## مستندات قانونية ذات صلة
 - [شروط الاستخدام](TERMS_OF_SERVICE.md)

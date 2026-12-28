@@ -46,7 +46,7 @@
 الالتزامات القانونية الملزمة.
 
 ## 7. التواصل
-استفسارات الثقة والحوكمة: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+استفسارات الثقة والحوكمة: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## مستندات قانونية ذات صلة
 - [شروط الاستخدام](TERMS_OF_SERVICE.md)
