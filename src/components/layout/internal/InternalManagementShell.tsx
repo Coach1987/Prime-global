@@ -3,6 +3,7 @@
 import { ReactNode, useEffect, useMemo, useState } from "react";
 import { usePathname, useRouter, Link } from "@/i18n/routing";
 import { useTranslations } from "next-intl";
+import { ThemeToggle } from "@/components/theme/ThemeToggle";
 import { primeButtonClasses } from "@/components/ui/prime/PrimeButton";
 import { emitAuthSessionChanged } from "@/lib/auth/client-session-sync";
 
@@ -111,14 +112,14 @@ export function InternalManagementShell({ locale, children }: InternalManagement
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-50 border-b border-blue-200/20 bg-[#06111d]/92 backdrop-blur-2xl">
-        <div className="mx-auto flex min-h-[72px] w-full max-w-[1380px] items-center justify-between gap-3 px-4 sm:px-6 md:px-10">
+      <header className="fixed inset-x-0 top-0 z-50 border-b border-blue-200/20 bg-[var(--pg-header-bg)] backdrop-blur-2xl">
+        <div className="relative mx-auto flex min-h-[72px] w-full max-w-[1380px] items-center justify-between gap-3 px-4 sm:px-6 md:px-10">
           <div>
             <p className="text-[11px] uppercase tracking-[0.18em] text-blue-200/80">Prime Global</p>
             <p className="text-sm font-semibold text-text-primary">{copy.internalPortal}</p>
           </div>
 
-          <nav className="hidden items-center gap-2 md:flex">
+          <nav className="hidden items-center gap-2 xl:flex">
             {showPrimaryLinks ? (
               primaryLinks.map((item) => (
                 <Link key={item.href} href={item.href} prefetch={false} className={primeButtonClasses("secondary", "sm")}>
@@ -137,9 +138,11 @@ export function InternalManagementShell({ locale, children }: InternalManagement
               {copy.logout}
             </button>
           </nav>
+
+          <ThemeToggle variant="compact" className="xl:absolute xl:end-1" />
         </div>
 
-        <div className="mx-auto flex w-full max-w-[1380px] flex-wrap gap-2 px-4 pb-3 sm:px-6 md:hidden">
+        <div className="mx-auto flex w-full max-w-[1380px] flex-wrap gap-2 px-4 pb-3 sm:px-6 xl:hidden">
           {showPrimaryLinks
             ? primaryLinks.map((item) => (
                   <Link key={item.href} href={item.href} prefetch={false} className={primeButtonClasses("secondary", "sm")}>
@@ -160,7 +163,8 @@ export function InternalManagementShell({ locale, children }: InternalManagement
         </div>
       </header>
 
-      {children}
+      {/* Tablet: the wrapped links make the fixed header taller than the pages allow for. */}
+      <div className="md:max-xl:pt-11">{children}</div>
     </>
   );
 }

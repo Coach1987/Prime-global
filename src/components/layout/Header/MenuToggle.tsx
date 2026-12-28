@@ -17,7 +17,7 @@ export function MenuToggle({ open, onToggle }: MenuToggleProps) {
       onClick={onToggle}
       aria-label={open ? t("closeMenu") : t("openMenu")}
       aria-expanded={open}
-      className="relative z-50 flex h-9 w-9 items-center justify-center rounded-full md:hidden"
+      className="relative z-50 flex h-9 w-9 items-center justify-center rounded-full xl:hidden"
     >
       <span className="relative flex h-[14px] w-[18px] flex-col justify-between">
         <span

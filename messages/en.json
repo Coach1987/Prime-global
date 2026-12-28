@@ -1,4 +1,13 @@
 {
+  "theme": {
+    "label": "Color theme",
+    "light": "Light",
+    "dark": "Dark",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode",
+    "appearance": "Appearance",
+    "appearanceDescription": "Choose how Prime Global looks. Your choice is saved for your account on this browser."
+  },
   "nav": {
     "home": "Home",
     "homeLabel": "Prime Global — Home",

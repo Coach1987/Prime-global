@@ -51,10 +51,10 @@ export function ContactInfoCard() {
       rounded-[30px]
       border
       border-white/10
-      bg-[linear-gradient(180deg,rgba(8,18,35,0.8),rgba(8,18,35,0.48))]
+      bg-[linear-gradient(180deg,rgb(var(--pg-surface-rgb,8_18_35)/calc(0.8*var(--pg-surface-gain,1))),rgb(var(--pg-surface-rgb,8_18_35)/calc(0.48*var(--pg-surface-gain,1))))]
       p-8
       backdrop-blur-[8px]
-      shadow-[0_24px_70px_rgba(0,0,0,.35)]
+      shadow-[0_24px_70px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.35*var(--pg-shadow-gain,1)))]
       md:p-10
     "
     >

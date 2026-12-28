@@ -1,12 +1,15 @@
+import { readThemeContext } from "@/lib/theme/server";
 import "../globals.css";
 
-export default function AuthLayout({
+export default async function AuthLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const { theme } = await readThemeContext();
+
   return (
-    <html lang="en">
+    <html lang="en" data-theme={theme}>
       <body className="min-h-screen">{children}</body>
     </html>
   );

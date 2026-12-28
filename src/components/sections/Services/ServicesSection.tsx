@@ -17,7 +17,7 @@ export function ServicesSection() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10"
       >
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,6,13,0.24)_0%,rgba(6,16,29,0.12)_45%,rgba(3,8,20,0.32)_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgb(var(--pg-scrim-rgb,2_6_13)/calc(0.24*var(--pg-scrim-gain,1)))_0%,rgb(var(--pg-scrim-rgb,6_16_29)/calc(0.12*var(--pg-scrim-gain,1)))_45%,rgb(var(--pg-scrim-rgb,3_8_20)/calc(0.32*var(--pg-scrim-gain,1)))_100%)]" />
 
         <div className="absolute left-1/2 top-0 h-px w-[72%] -translate-x-1/2 bg-gradient-to-r from-transparent via-blue-300/25 to-transparent" />
 
@@ -43,7 +43,7 @@ export function ServicesSection() {
           className="mx-auto mt-8 flex max-w-md items-center gap-4"
         >
           <span className="h-px flex-1 bg-gradient-to-r from-transparent to-blue-400/35" />
-          <span className="h-1.5 w-1.5 rounded-full bg-blue-300 shadow-[0_0_12px_rgba(125,211,252,0.8)]" />
+          <span className="h-1.5 w-1.5 rounded-full bg-blue-300 shadow-[0_0_12px_rgb(var(--pg-glow-rgb,125_211_252)/calc(0.8*var(--pg-glow-gain,1)))]" />
           <span className="h-px flex-1 bg-gradient-to-l from-transparent to-blue-400/35" />
         </div>
 

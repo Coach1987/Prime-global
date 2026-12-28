@@ -62,7 +62,7 @@ export function FAQSection() {
   }, []);
 
   return (
-    <section className="relative bg-bg-primary py-16 md:py-32">
+    <section className="relative bg-[var(--pg-section-bg,#0a0e14)] py-16 md:py-32">
       <div className="mx-auto max-w-[820px] px-5 md:px-8">
         <SectionHeading eyebrow={t("eyebrow")} title={t("title")} description={t("description")} />
 

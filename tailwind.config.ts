@@ -1,5 +1,24 @@
 import type { Config } from "tailwindcss";
 
+/**
+ * Theme-aware colour. `dark` is the literal the dark design has always used;
+ * it is the CSS fallback, so dark mode needs no variables of its own and
+ * cannot drift. Light Mode sets `--pg-<token>-rgb` once, in globals.css.
+ */
+const themed = (token: string, dark: string) => `rgb(var(--pg-${token}-rgb, ${dark}) / <alpha-value>)`;
+
+/** Text: Light raises translucent text so it keeps AA contrast on white. */
+const themedText = (token: string, dark: string) =>
+  `rgb(var(--pg-${token}-rgb, ${dark}) / calc(<alpha-value> * var(--pg-text-gain, 1)))`;
+
+/** Hairlines drawn in low-alpha white need more presence on a light page. */
+const themedLine = (token: string, dark: string) =>
+  `rgb(var(--pg-${token}-rgb, ${dark}) / calc(<alpha-value> * var(--pg-${token}-gain, 1)))`;
+
+/** Panels: Light lowers their alpha so the page shows through as glass. */
+const themedGlass = (token: string, dark: string) =>
+  `rgb(var(--pg-${token}-rgb, ${dark}) / calc(<alpha-value> * var(--pg-glass-gain, 1)))`;
+
 const config: Config = {
   darkMode: "class",
   content: [
@@ -11,9 +30,9 @@ const config: Config = {
     extend: {
       colors: {
         bg: {
-          primary: "#0A0E14",
-          secondary: "#10151D",
-          elevated: "#161C26",
+          primary: themed("bg-primary", "10 14 20"),
+          secondary: themed("bg-secondary", "16 21 29"),
+          elevated: themed("bg-elevated", "22 28 38"),
         },
         charcoal: {
           DEFAULT: "#1A1F28",
@@ -36,9 +55,101 @@ const config: Config = {
         text: {
           primary: "rgb(var(--pg-text-primary-rgb) / <alpha-value>)",
           secondary: "rgb(var(--pg-text-secondary-rgb) / <alpha-value>)",
-          tertiary: "#6B7280",
+          tertiary: themed("text-subtle", "107 114 128"),
         },
         whatsapp: "#25D366",
+      },
+      // Palette shades used directly in components, re-declared per property
+      // so e.g. blue-300 can be a readable text colour and a soft line.
+      textColor: {
+        // The accent stays bright for fills and lines; as text Light deepens it.
+        gold: {
+          DEFAULT: "rgb(var(--pg-text-link-rgb, var(--pg-accent-rgb)) / <alpha-value>)",
+          bright: "rgb(var(--pg-text-link-rgb, var(--pg-accent-bright-rgb)) / <alpha-value>)",
+        },
+        accent: {
+          primary: "rgb(var(--pg-text-link-rgb, var(--pg-accent-rgb)) / <alpha-value>)",
+          bright: "rgb(var(--pg-text-link-rgb, var(--pg-accent-bright-rgb)) / <alpha-value>)",
+        },
+        white: themedText("text-strong", "255 255 255"),
+        slate: {
+          100: themedText("text-strong", "241 245 249"),
+          200: themedText("text-strong", "226 232 240"),
+          300: themedText("text-muted", "203 213 225"),
+          400: themedText("text-muted", "148 163 184"),
+          500: themedText("text-subtle", "100 116 139"),
+        },
+        blue: {
+          50: themedText("text-accent-strong", "239 246 255"),
+          100: themedText("text-accent-strong", "219 234 254"),
+          200: themedText("text-accent-strong", "191 219 254"),
+          300: themedText("text-accent", "147 197 253"),
+        },
+        red: {
+          100: themedText("text-danger", "254 226 226"),
+          200: themedText("text-danger", "254 202 202"),
+          300: themedText("text-danger", "252 165 165"),
+          400: themedText("text-danger", "248 113 113"),
+        },
+        rose: {
+          200: themedText("text-danger", "254 205 211"),
+          300: themedText("text-danger", "253 164 175"),
+        },
+        emerald: {
+          200: themedText("text-success", "167 243 208"),
+          300: themedText("text-success", "110 231 183"),
+          400: themedText("text-success", "52 211 153"),
+        },
+        amber: {
+          100: themedText("text-warning", "254 243 199"),
+          200: themedText("text-warning", "253 230 138"),
+        },
+        // `text-bg-primary` is the label colour on solid accent buttons.
+        bg: { primary: themedText("on-accent", "10 14 20") },
+      },
+      backgroundColor: {
+        // Page-coloured panels: Light thins them into glass.
+        bg: {
+          primary: themedGlass("bg-primary", "10 14 20"),
+          secondary: themedGlass("bg-secondary", "16 21 29"),
+        },
+        white: themed("tint", "255 255 255"),
+        blue: {
+          100: themed("fill-accent", "219 234 254"),
+          200: themed("fill-accent", "191 219 254"),
+          300: themed("fill-accent", "147 197 253"),
+          400: themed("fill-accent", "96 165 250"),
+          500: themed("fill-accent", "59 130 246"),
+        },
+        emerald: { 400: themed("fill-success", "52 211 153") },
+        red: { 950: themed("fill-danger", "69 10 10") },
+      },
+      borderColor: {
+        white: themedLine("line", "255 255 255"),
+        blue: {
+          100: themed("line-accent", "219 234 254"),
+          200: themed("line-accent", "191 219 254"),
+          300: themed("line-accent", "147 197 253"),
+        },
+      },
+      ringColor: {
+        white: themed("text-strong", "255 255 255"),
+        blue: {
+          200: themed("text-accent", "191 219 254"),
+          300: themed("text-accent", "147 197 253"),
+          400: themed("text-accent", "96 165 250"),
+        },
+      },
+      gradientColorStops: {
+        blue: {
+          200: themed("line-accent", "191 219 254"),
+          300: themed("line-accent", "147 197 253"),
+          400: themed("line-accent", "96 165 250"),
+          500: themed("btn-wide-via", "59 130 246"),
+          600: themed("btn-wide-from", "37 99 235"),
+        },
+        slate: { 700: themed("badge-from", "51 65 85") },
+        cyan: { 400: themed("btn-wide-to", "34 211 238") },
       },
       fontFamily: {
         // Luxury serif for headings in LTR (English) contexts — resolves

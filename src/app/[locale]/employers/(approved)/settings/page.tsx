@@ -1,4 +1,5 @@
 import { Link } from "@/i18n/routing";
+import { AppearanceSettings } from "@/components/theme/AppearanceSettings";
 import {
   employerPageShell,
   employerSecondaryButton,
@@ -47,6 +48,11 @@ export default async function EmployerSettingsPage({
                 : "Language and access preferences are saved at account level."}
             </p>
           </article>
+
+          <AppearanceSettings
+            className={employerSectionCard}
+            headingClassName="font-heading text-2xl text-text-primary"
+          />
         </div>
       </section>
     </main>

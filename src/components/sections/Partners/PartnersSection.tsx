@@ -8,7 +8,7 @@ const PARTNER_KEYS = ["network", "standards", "reach", "delivery"] as const;
 export function PartnersSection() {
   const t = useTranslations("partners");
   return (
-    <section id="partners" className="relative overflow-hidden bg-[#030711] py-24 md:py-36">
+    <section id="partners" className="relative overflow-hidden bg-[var(--pg-section-bg,#030711)] py-24 md:py-36">
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_top_left,rgba(92,149,255,0.12),transparent_38%)]" />
 
       <div className="mx-auto max-w-[1380px] px-5 md:px-10">
@@ -24,7 +24,7 @@ export function PartnersSection() {
           {PARTNER_KEYS.map((key) => (
             <div
               key={key}
-              className="rounded-[24px] border border-white/10 bg-gradient-to-br from-white/[0.05] to-white/[0.02] p-6 shadow-[0_18px_45px_rgba(0,0,0,0.2)] backdrop-blur-xl"
+              className="rounded-[24px] border border-white/10 bg-gradient-to-br from-white/[0.05] to-white/[0.02] p-6 shadow-[0_18px_45px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.2*var(--pg-shadow-gain,1)))] backdrop-blur-xl"
             >
               <div className="flex h-11 w-11 items-center justify-center rounded-full border border-blue-300/28 bg-blue-400/[0.1] text-blue-200">
                 <span className="text-sm font-semibold">✦</span>

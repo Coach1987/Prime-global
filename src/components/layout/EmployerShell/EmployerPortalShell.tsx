@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, usePathname, useRouter } from "@/i18n/routing";
 import { LanguageSwitcher } from "@/components/layout/Header/LanguageSwitcher";
+import { ThemeToggle } from "@/components/theme/ThemeToggle";
 import { emitAuthSessionChanged } from "@/lib/auth/client-session-sync";
 
 type EmployerPortalShellProps = {
@@ -149,8 +150,8 @@ export function EmployerPortalShell({ locale, children }: EmployerPortalShellPro
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-50 border-b border-gold/20 bg-[#06111d]/92 backdrop-blur-2xl">
-        <div className="mx-auto flex h-[86px] w-full max-w-[1280px] items-center justify-between gap-3 px-4 sm:px-6 md:px-8">
+      <header className="fixed inset-x-0 top-0 z-50 border-b border-gold/20 bg-[var(--pg-header-bg)] backdrop-blur-2xl">
+        <div className="relative mx-auto flex h-[86px] w-full max-w-[1280px] items-center justify-between gap-3 px-4 sm:px-6 md:px-8">
           <div className="flex min-w-0 items-center gap-3">
             <Link href={isApproved ? "/employers/dashboard" : "/employer/pending-approval"} className="relative block h-10 w-36 shrink-0">
               <Image
@@ -172,7 +173,7 @@ export function EmployerPortalShell({ locale, children }: EmployerPortalShellPro
             </div>
           </div>
 
-          <div className="hidden items-center gap-2 md:flex">
+          <div className="hidden items-center gap-2 xl:flex">
             {availableNavItems.map((item) => {
               const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
               return (
@@ -187,7 +188,7 @@ export function EmployerPortalShell({ locale, children }: EmployerPortalShellPro
             })}
           </div>
 
-          <div className="hidden items-center gap-2 md:flex">
+          <div className="hidden items-center gap-2 xl:flex">
             <span className="rounded-full border border-gold/30 px-3 py-1 text-[11px] font-semibold text-gold">
               {verificationLabel}
             </span>
@@ -204,7 +205,9 @@ export function EmployerPortalShell({ locale, children }: EmployerPortalShellPro
             </button>
           </div>
 
-          <div ref={menuRootRef} className="relative md:hidden">
+          <ThemeToggle variant="compact" className="ms-auto xl:absolute xl:end-0.5 xl:ms-0 xl:h-7 xl:w-7" />
+
+          <div ref={menuRootRef} className="relative xl:hidden">
             <button
               type="button"
               aria-label={isArabic ? "فتح قائمة البوابة" : "Open portal menu"}
@@ -218,7 +221,7 @@ export function EmployerPortalShell({ locale, children }: EmployerPortalShellPro
 
             <div
               role="menu"
-              className={`absolute end-0 top-12 flex w-64 flex-col gap-2 rounded-2xl border border-gold/20 bg-[#081326]/98 p-3 shadow-[0_20px_40px_rgba(0,0,0,0.45)] transition-opacity duration-150 ${menuOpen ? "visible opacity-100" : "pointer-events-none invisible opacity-0"}`}
+              className={`absolute end-0 top-12 flex w-64 flex-col gap-2 rounded-2xl border border-gold/20 bg-[var(--pg-popover-bg)] md:bg-[var(--pg-popover-bg,#0a0e14)] p-3 shadow-[0_20px_40px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.45*var(--pg-shadow-gain,1)))] transition-opacity duration-150 ${menuOpen ? "visible opacity-100" : "pointer-events-none invisible opacity-0"}`}
             >
               <p className="px-2 pb-1 text-[11px] uppercase tracking-[0.14em] text-gold">{verificationLabel}</p>
               {availableNavItems.map((item) => (

@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { usePathname } from "@/i18n/routing";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { useTheme } from "@/components/theme/ThemeProvider";
 import type { AppRole } from "@/lib/server/security/auth";
 
 type AppFrameProps = {
@@ -14,6 +15,7 @@ type AppFrameProps = {
 
 export function AppFrame({ children, initialRole = null }: AppFrameProps) {
   const pathname = usePathname();
+  const { syncThemeAccount } = useTheme();
   const [resolvedRole, setResolvedRole] = useState<AppRole | null>(initialRole);
   const internalPrefix = "/admin";
   const employerPrefix = "/employers";
@@ -41,6 +43,14 @@ export function AppFrame({ children, initialRole = null }: AppFrameProps) {
 
         if (!cancelled) {
           setResolvedRole(nextRole);
+
+          // Only a definite answer moves the theme to another account; a
+          // failed or throttled request leaves the current one in place.
+          if (payload?.success && payload?.data?.userId) {
+            syncThemeAccount(String(payload.data.userId));
+          } else if (payload?.error?.code === "UNAUTHENTICATED") {
+            syncThemeAccount(null);
+          }
         }
       } catch {
         if (!cancelled) {
@@ -54,7 +64,7 @@ export function AppFrame({ children, initialRole = null }: AppFrameProps) {
     return () => {
       cancelled = true;
     };
-  }, [pathname]);
+  }, [pathname, syncThemeAccount]);
 
   if (isInternalRoute || isEmployerRoute || (isEmployerSession && isEmployerRoute)) {
     return <>{children}</>;

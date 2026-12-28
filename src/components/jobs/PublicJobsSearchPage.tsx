@@ -424,7 +424,7 @@ export function PublicJobsSearchPage() {
           </div>
         </form>
 
-        <section className="mt-8 rounded-2xl border border-blue-300/25 bg-[#0b1d35]/45 p-5" aria-label={discoveryTitle}>
+        <section className="mt-8 rounded-2xl border border-blue-300/25 bg-[rgb(var(--pg-surface-rgb,11_29_53)/calc(0.45*var(--pg-surface-gain,1)))] p-5" aria-label={discoveryTitle}>
           <h2 className="font-heading text-2xl text-text-primary">{discoveryTitle}</h2>
 
           {discoveryLoading ? <p className="mt-3 text-sm text-text-secondary">{copy.loading}</p> : null}

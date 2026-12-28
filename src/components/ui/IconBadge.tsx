@@ -137,10 +137,10 @@ export function IconBadge({ icon, size = "md", className }: IconBadgeProps) {
     <span
       className={cn(
         "relative flex shrink-0 items-center justify-center rounded-full",
-        "bg-gradient-to-br from-[#12375d] to-bg-secondary",
+        "bg-gradient-to-br from-[rgb(var(--pg-badge-from-rgb,18_55_93))] to-bg-secondary",
         "border border-accent-bright/30 text-accent-bright",
         "shadow-[0_0_0_rgba(56,145,255,0)] transition-all duration-300 ease-premium-out",
-        "group-hover:scale-[1.08] group-hover:border-accent-bright/60 group-hover:shadow-[0_0_24px_rgba(74,163,255,0.36)]",
+        "group-hover:scale-[1.08] group-hover:border-accent-bright/60 group-hover:shadow-[0_0_24px_rgb(var(--pg-glow-rgb,74_163_255)/calc(0.36*var(--pg-glow-gain,1)))]",
         wrapper,
         className
       )}

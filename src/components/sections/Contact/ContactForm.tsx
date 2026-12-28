@@ -62,7 +62,7 @@ export function ContactForm() {
     );
 
   return (
-    <div className="relative overflow-hidden rounded-[30px] border border-white/10 bg-[linear-gradient(180deg,rgba(8,18,35,0.8),rgba(8,18,35,0.48))] p-8 shadow-[0_24px_70px_rgba(0,0,0,.35)] backdrop-blur-[8px] md:p-10">
+    <div className="relative overflow-hidden rounded-[30px] border border-white/10 bg-[linear-gradient(180deg,rgb(var(--pg-surface-rgb,8_18_35)/calc(0.8*var(--pg-surface-gain,1))),rgb(var(--pg-surface-rgb,8_18_35)/calc(0.48*var(--pg-surface-gain,1))))] p-8 shadow-[0_24px_70px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.35*var(--pg-shadow-gain,1)))] backdrop-blur-[8px] md:p-10">
 
       <div className="absolute -right-24 -top-24 h-60 w-60 rounded-full bg-blue-500/10 blur-[120px]" />
 
@@ -127,7 +127,7 @@ export function ContactForm() {
         <button
           disabled={submitState === "submitting"}
           type="submit"
-          className="inline-flex w-full items-center justify-center rounded-2xl bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-400 px-8 py-4 text-white font-semibold shadow-[0_18px_45px_rgba(30,120,255,.35)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_55px_rgba(30,120,255,.45)] disabled:opacity-60"
+          className="inline-flex w-full items-center justify-center rounded-2xl bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-400 px-8 py-4 text-[#fff] font-semibold shadow-[0_18px_45px_rgb(var(--pg-glow-rgb,30_120_255)/calc(0.35*var(--pg-glow-gain,1)))] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_55px_rgb(var(--pg-glow-rgb,30_120_255)/calc(0.45*var(--pg-glow-gain,1)))] disabled:opacity-60"
         >
           {submitState === "submitting"
             ? t("sending")

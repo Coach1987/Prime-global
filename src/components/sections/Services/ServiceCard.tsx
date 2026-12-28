@@ -23,7 +23,7 @@ export function ServiceCard({
   return (
     <Link
       href={`/services/${service.slug}`}
-      className="group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-white/10 bg-[linear-gradient(135deg,rgba(8,18,35,0.78),rgba(8,18,35,0.44))] p-7 shadow-[0_24px_70px_rgba(3,8,20,0.35)] backdrop-blur-[6px] transition-all duration-500 hover:-translate-y-2 hover:border-blue-300/35 hover:bg-[linear-gradient(135deg,rgba(10,24,45,0.84),rgba(10,24,45,0.5))] hover:shadow-[0_32px_90px_rgba(11,31,65,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300/70 focus-visible:ring-offset-2 focus-visible:ring-offset-[#030814]"
+      className="group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-white/10 bg-[linear-gradient(135deg,rgb(var(--pg-surface-rgb,8_18_35)/calc(0.78*var(--pg-surface-gain,1))),rgb(var(--pg-surface-rgb,8_18_35)/calc(0.44*var(--pg-surface-gain,1))))] p-7 shadow-[0_24px_70px_rgb(var(--pg-shadow-rgb,3_8_20)/calc(0.35*var(--pg-shadow-gain,1)))] backdrop-blur-[6px] transition-all duration-500 hover:-translate-y-2 hover:border-blue-300/35 hover:bg-[linear-gradient(135deg,rgb(var(--pg-surface-rgb,10_24_45)/calc(0.84*var(--pg-surface-gain,1))),rgb(var(--pg-surface-rgb,10_24_45)/calc(0.5*var(--pg-surface-gain,1))))] hover:shadow-[0_32px_90px_rgb(var(--pg-shadow-rgb,11_31_65)/calc(0.35*var(--pg-shadow-gain,1)))] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300/70 focus-visible:ring-offset-2 focus-visible:ring-offset-[rgb(var(--pg-surface-rgb,3_8_20))]"
     >
       <div
         aria-hidden="true"
