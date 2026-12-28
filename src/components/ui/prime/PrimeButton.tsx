@@ -29,7 +29,7 @@ export function primeButtonClasses(variant: PrimeButtonVariant = "primary", size
     base,
     sizeClass,
     "border border-blue-100/55 text-[#ecf6ff]",
-    "bg-gradient-to-b from-[rgb(var(--pg-btn-from-rgb,110_200_255))] via-[rgb(var(--pg-btn-via-rgb,46_143_255))] to-[rgb(var(--pg-btn-to-rgb,11_95_199))]",
+    "pg-btn-gloss bg-gradient-to-b from-[rgb(var(--pg-btn-from-rgb,110_200_255))] via-[rgb(var(--pg-btn-via-rgb,46_143_255))] to-[rgb(var(--pg-btn-to-rgb,11_95_199))]",
     "shadow-[inset_0_1px_0_rgba(255,255,255,0.6),inset_0_-1px_2px_rgb(var(--pg-shadow-rgb,5_27_66)/calc(0.6*var(--pg-shadow-gain,1))),0_0_0_1px_rgb(var(--pg-glow-rgb,168_214_255)/calc(0.22*var(--pg-glow-gain,1))),0_12px_28px_rgb(var(--pg-glow-rgb,13_86_183)/calc(0.38*var(--pg-glow-gain,1))),0_0_24px_rgb(var(--pg-glow-rgb,79_163_255)/calc(0.32*var(--pg-glow-gain,1)))]",
     "before:pointer-events-none before:absolute before:inset-0 before:rounded-full before:bg-gradient-to-r before:from-transparent before:via-white/40 before:to-transparent before:-translate-x-[140%]",
     "hover:-translate-y-0.5 hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.72),inset_0_-1px_2px_rgb(var(--pg-shadow-rgb,5_27_66)/calc(0.7*var(--pg-shadow-gain,1))),0_0_0_1px_rgb(var(--pg-glow-rgb,190_226_255)/calc(0.42*var(--pg-glow-gain,1))),0_18px_30px_rgb(var(--pg-glow-rgb,14_94_198)/calc(0.44*var(--pg-glow-gain,1))),0_0_30px_rgb(var(--pg-glow-rgb,100_182_255)/calc(0.56*var(--pg-glow-gain,1)))] hover:before:translate-x-[140%] hover:before:transition-transform hover:before:duration-700",

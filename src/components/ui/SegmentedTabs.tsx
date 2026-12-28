@@ -86,7 +86,7 @@ export function SegmentedTabs({ label, items, activeIndex, onChange, className, 
         aria-hidden="true"
         className={cn(
           "pointer-events-none absolute bottom-[3px] top-[3px] z-0 rounded-full border border-blue-100/45",
-          "bg-gradient-to-b from-[rgb(var(--pg-btn-from-rgb,103_194_255))] via-[rgb(var(--pg-btn-via-rgb,45_142_247))] to-[rgb(var(--pg-btn-to-rgb,10_90_188))]",
+          "pg-btn-gloss bg-gradient-to-b from-[rgb(var(--pg-btn-from-rgb,103_194_255))] via-[rgb(var(--pg-btn-via-rgb,45_142_247))] to-[rgb(var(--pg-btn-to-rgb,10_90_188))]",
           "shadow-[inset_0_1px_0_rgba(255,255,255,0.5),0_0_0_1px_rgb(var(--pg-glow-rgb,181_220_255)/calc(0.34*var(--pg-glow-gain,1))),0_0_22px_rgb(var(--pg-glow-rgb,68_149_255)/calc(0.5*var(--pg-glow-gain,1)))]",
           "transform-gpu transition-transform duration-[280ms] ease-in-out will-change-transform"
         )}

@@ -339,9 +339,14 @@ html[data-theme="light"] .prime-auth-metallic-title {
   text-shadow: none;
 }
 
+/* The gloss ends above the label, so white text keeps AA contrast */
+html[data-theme="light"] .pg-btn-gloss {
+  --tw-gradient-via-position: 28%;
+}
+
 html[data-theme="light"] .prime-auth-pill {
   color: #fff;
-  background-image: linear-gradient(180deg, #4ea9f4 0%, #1262d0 48%, #0554b6 100%);
+  background-image: linear-gradient(180deg, #4ea9f4 0%, #1262d0 28%, #0554b6 100%);
 }
 
 html[data-theme="light"] .prime-auth-pill-outline {
