@@ -6,7 +6,7 @@ import { buildBreadcrumbListJsonLd, buildLocalizedAlternates } from "@/lib/seo/p
 const ApplicationForm = dynamic(
   () => import("@/features/careers/components").then((mod) => mod.ApplicationForm),
   {
-    loading: () => <div className="mx-auto mt-6 h-[700px] w-full max-w-5xl animate-pulse rounded-3xl bg-[#0f1a2d]" />,
+    loading: () => <div className="mx-auto mt-6 h-[700px] w-full max-w-5xl animate-pulse rounded-3xl bg-[rgb(var(--pg-surface-rgb,15_26_45))]" />,
   }
 );
 

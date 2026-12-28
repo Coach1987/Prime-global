@@ -24,7 +24,7 @@ export function PartnersSection() {
           {PARTNER_KEYS.map((key) => (
             <div
               key={key}
-              className="pg-panel rounded-[24px] border border-white/10 bg-gradient-to-br from-white/[0.05] to-white/[0.02] p-6 shadow-[0_18px_45px_rgba(0,0,0,0.2)] backdrop-blur-xl"
+              className="rounded-[24px] border border-white/10 bg-gradient-to-br from-white/[0.05] to-white/[0.02] p-6 shadow-[0_18px_45px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.2*var(--pg-shadow-gain,1)))] backdrop-blur-xl"
             >
               <div className="flex h-11 w-11 items-center justify-center rounded-full border border-blue-300/28 bg-blue-400/[0.1] text-blue-200">
                 <span className="text-sm font-semibold">✦</span>

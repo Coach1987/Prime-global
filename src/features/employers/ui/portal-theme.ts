@@ -1,6 +1,6 @@
 export const employerPageShell = "mx-auto w-full max-w-[1280px] px-4 pb-20 pt-[124px] sm:px-6 md:px-8";
 
-export const employerSurfaceCard = "pg-panel-surface rounded-3xl border border-gold/20 bg-bg-secondary/80 p-7 shadow-[0_20px_70px_rgba(0,0,0,0.26)] backdrop-blur-xl md:p-10";
+export const employerSurfaceCard = "rounded-3xl border border-gold/20 bg-bg-secondary/80 p-7 shadow-[0_20px_70px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.26*var(--pg-shadow-gain,1)))] backdrop-blur-xl md:p-10";
 
 export const employerSectionCard = "rounded-2xl border border-gold/15 bg-bg-primary/65 p-5 transition-colors duration-200";
 

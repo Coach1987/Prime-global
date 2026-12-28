@@ -52,7 +52,7 @@ function Field({
       <input
         type={type}
         {...register(name)}
-        className="w-full rounded-xl border border-white/15 bg-[#0f1a2b] px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:border-blue-300/60 focus:outline-none"
+        className="w-full rounded-xl border border-white/15 bg-[rgb(var(--pg-surface-rgb,15_26_43))] px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:border-blue-300/60 focus:outline-none"
       />
       {error && <span className="text-xs text-rose-300">{error}</span>}
     </label>
@@ -178,7 +178,7 @@ export function ApplicationForm() {
   }
 
   return (
-    <section className="pg-panel mx-auto max-w-5xl rounded-[26px] border border-white/10 bg-[#0d1624]/88 p-5 shadow-[0_24px_74px_rgba(0,0,0,0.42)] sm:p-8" aria-labelledby="careers-apply-heading">
+    <section className="mx-auto max-w-5xl rounded-[26px] border border-white/10 bg-[var(--pg-card-bg)] p-5 shadow-[0_24px_74px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.42*var(--pg-shadow-gain,1)))] sm:p-8" aria-labelledby="careers-apply-heading">
       <header className="mb-6 sm:mb-8">
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-gold/90">{t("eyebrow")}</p>
         <h1 id="careers-apply-heading" className="mt-2 font-heading text-[32px] text-white sm:text-[44px]">
@@ -202,7 +202,7 @@ export function ApplicationForm() {
           <textarea
             {...register("coverLetter")}
             rows={6}
-            className="w-full rounded-xl border border-white/15 bg-[#0f1a2b] px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:border-blue-300/60 focus:outline-none"
+            className="w-full rounded-xl border border-white/15 bg-[rgb(var(--pg-surface-rgb,15_26_43))] px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:border-blue-300/60 focus:outline-none"
           />
           {errors.coverLetter && <span className="text-xs text-rose-300">{getFieldError(errors.coverLetter, t)}</span>}
         </label>
@@ -216,13 +216,13 @@ export function ApplicationForm() {
 
         <div className="space-y-3">
           <h2 className="text-sm font-semibold uppercase tracking-[0.14em] text-blue-200">Certificates and supporting documents</h2>
-          <label className="block rounded-2xl border border-dashed border-blue-300/35 bg-[#101d31]/60 p-5 text-sm text-slate-200">
+          <label className="block rounded-2xl border border-dashed border-blue-300/35 bg-[rgb(var(--pg-surface-rgb,16_29_49)/calc(0.6*var(--pg-surface-gain,1)))] p-5 text-sm text-slate-200">
             <span className="block text-xs uppercase tracking-[0.14em] text-slate-400">Optional</span>
             <input
               type="file"
               multiple
               accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.webp"
-              className="mt-3 block w-full text-sm text-slate-200 file:mr-4 file:rounded-full file:border-0 file:bg-blue-500 file:px-4 file:py-2 file:text-sm file:font-semibold file:text-white"
+              className="mt-3 block w-full text-sm text-slate-200 file:mr-4 file:rounded-full file:border-0 file:bg-blue-500 file:px-4 file:py-2 file:text-sm file:font-semibold file:text-[#fff]"
               onChange={(event) => handleSelectSupportingFiles(event.target.files)}
             />
           </label>
@@ -258,7 +258,7 @@ export function ApplicationForm() {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="inline-flex min-h-[50px] items-center justify-center rounded-full border border-blue-100/45 bg-gradient-to-r from-[#2a85eb] via-[#4fa8ff] to-[#1d66c8] px-7 py-3 text-sm font-semibold text-white shadow-[0_14px_34px_rgba(67,149,246,0.3)] transition-all duration-300 hover:-translate-y-1 disabled:cursor-not-allowed disabled:opacity-65"
+            className="inline-flex min-h-[50px] items-center justify-center rounded-full border border-blue-100/45 bg-gradient-to-r from-[rgb(var(--pg-btn-wide-from-rgb,42_133_235))] via-[rgb(var(--pg-btn-wide-via-rgb,79_168_255))] to-[rgb(var(--pg-btn-wide-to-rgb,29_102_200))] px-7 py-3 text-sm font-semibold text-[#fff] shadow-[0_14px_34px_rgb(var(--pg-glow-rgb,67_149_246)/calc(0.3*var(--pg-glow-gain,1)))] transition-all duration-300 hover:-translate-y-1 disabled:cursor-not-allowed disabled:opacity-65"
           >
             {isSubmitting ? t("submitting") : t("submit")}
           </button>

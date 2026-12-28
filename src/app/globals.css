@@ -179,108 +179,183 @@
 }
 
 /* ---------------------------------------------------------------------------
- * Light Mode = Dark Mode + a translucent white main background.
+ * Light Mode (Owner-approved reference: "A Measured Path Forward")
  *
- * Only the page background layers change, plus the text listed at the end that
- * sits directly on that background. Frames, buttons, icons, cards, effects and
- * all other text keep their Dark Mode values, so never add colours for them here.
+ * White to light-blue gradients, the original night photographs glowing
+ * through, white-edged glass cards and blue text. This is the only place light
+ * colours are defined. Dark Mode is the default and has no block: every themed
+ * value falls back to its original dark literal (see `themed()` in
+ * tailwind.config.ts and `var(--pg-*, <dark>)` in classes).
  * ------------------------------------------------------------------------- */
 html[data-theme="light"] {
-  /* Solid page canvas and the translucent washes above it */
-  --pg-canvas-rgb: 255 255 255;
-  --pg-scrim-rgb: 255 255 255;
+  color-scheme: light;
 
-  /* Plain sections show the page gradient instead of a flat white */
+  /* Accent: bright for fills and lines, deeper where it is text */
+  --pg-accent-rgb: 9 113 231;
+  --pg-accent-bright-rgb: 9 113 231;
+  --pg-accent-muted-rgb: 5 96 196;
+  --pg-text-link-rgb: 1 58 178;
+  --pg-line-accent-rgb: 9 113 231;
+  --pg-fill-accent-rgb: 9 113 231;
+  --pg-on-accent-rgb: 255 255 255;
+  --pg-metallic-1-rgb: 1 20 100;
+  --pg-metallic-2-rgb: 10 48 140;
+
+  /* Text: blue, never black */
+  --pg-text-primary-rgb: 1 20 100;
+  --pg-text-strong-rgb: 1 20 100;
+  --pg-text-secondary-rgb: 10 48 140;
+  --pg-text-muted-rgb: 10 48 140;
+  --pg-text-subtle-rgb: 36 72 146;
+  --pg-text-accent-rgb: 1 58 178;
+  --pg-text-accent-strong-rgb: 1 49 160;
+  --pg-text-danger-rgb: 164 20 30;
+  --pg-text-success-rgb: 0 84 62;
+  --pg-text-warning-rgb: 112 62 0;
+  --pg-text-gain: 1.4;
+
+  /* Page and glass */
+  --pg-page-gradient:
+    radial-gradient(90% 60% at 12% 0%, rgb(255 255 255 / 0.95) 0%, rgb(255 255 255 / 0) 70%),
+    radial-gradient(80% 55% at 92% 30%, rgb(255 255 255 / 0.6) 0%, rgb(255 255 255 / 0) 72%),
+    linear-gradient(180deg, #d9e8fd 0%, #bed6f8 46%, #cfe2fc 78%, #e4effe 100%);
   --pg-section-bg: transparent;
+  --pg-bg-primary-rgb: 248 251 255;
+  --pg-bg-secondary-rgb: 236 244 255;
+  --pg-bg-elevated-rgb: 226 238 254;
+  --pg-canvas-rgb: 205 225 251;
+  --pg-surface-rgb: 240 247 255;
+  --pg-scrim-rgb: 214 230 252;
+  --pg-tint-rgb: 9 113 231;
+  --pg-sheen-rgb: 240 247 255;
+  --pg-glass-gain: 0.72;
+  --pg-surface-gain: 0.82;
+  --pg-scrim-gain: 0.3;
+  --pg-hero-well-rgb: 150 192 246;
+  --pg-sheen-gain: 8;
+  --pg-amber-surface-rgb: 255 240 205;
+  --pg-amber-surface-alpha: 0.95;
+  --pg-fill-success-rgb: 15 118 84;
+  --pg-fill-danger-rgb: 220 60 50;
+  --pg-card-bg: rgb(240 247 255 / 0.6);
+  --pg-header-bg: rgb(214 231 253 / 0.82);
+  --pg-popover-bg: rgb(240 247 255 / 0.98);
 
-  /* These bars and popovers let the dark page show through; keep that look. */
-  --pg-header-bg: #0a0e14;
-  --pg-popover-bg: #0a0e14;
+  /* Hairlines and elevation */
+  --pg-line-rgb: 9 90 200;
+  --pg-line-gain: 2;
+  --pg-glass-edge: rgb(255 255 255 / 0.85);
+  --pg-shadow-rgb: 20 70 150;
+  --pg-shadow-gain: 0.36;
+  --pg-glow-rgb: 56 145 255;
+  --pg-glow-gain: 0.5;
+
+  /* Gradients: primary button, icon badge, display titles */
+  --pg-btn-from-rgb: 78 169 244;
+  --pg-btn-via-rgb: 18 98 208;
+  --pg-btn-to-rgb: 5 84 182;
+  /* Side-to-side gradients run under the whole label, so they start deeper */
+  --pg-btn-wide-from-rgb: 26 110 222;
+  --pg-btn-wide-via-rgb: 20 101 212;
+  --pg-btn-wide-to-rgb: 5 84 182;
+  --pg-badge-from-rgb: 214 231 253;
+  --pg-badge-via-rgb: 232 242 255;
+  --pg-badge-to-rgb: 248 251 255;
+  --pg-title-from-rgb: 1 20 100;
+  --pg-title-via-rgb: 1 34 130;
+  --pg-title-to-rgb: 1 58 178;
+
+  background-color: #cfe2fc;
 }
 
+/* One gradient fixed behind every page, so long and short pages, public and
+ * internal, all share the same distribution. */
 html[data-theme="light"] body {
-  /* Translucent white over the original dark page colour */
-  background-image: linear-gradient(
-    180deg,
-    rgb(255 255 255 / 0.97) 0%,
-    rgb(255 255 255 / 0.92) 55%,
-    rgb(255 255 255 / 0.95) 100%
-  );
+  background-color: transparent;
 }
 
-/* The world map and city photos stay, softened by the white canvas behind them. */
-html[data-theme="light"] [data-hero-map] {
-  opacity: 0.4;
+html[data-theme="light"] body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--pg-page-gradient);
+  pointer-events: none;
+}
+
+html[data-theme="light"] :is(input, textarea)::placeholder {
+  color: rgb(var(--pg-text-subtle-rgb));
+}
+
+/* Glass panels carry a white edge */
+html[data-theme="light"] :is(section, article, div, form, aside)[class*="backdrop-blur"][class*="border"] {
+  border-color: var(--pg-glass-edge);
+}
+
+/* The original night photographs, graded to daylight (DaylightPhotoFilter):
+ * dark areas take the page blue while the city lights keep their colour. */
+html[data-theme="light"] [data-cinematic-background] {
+  background-color: #a9c8f4;
 }
 
 html[data-theme="light"] [data-cinematic-image] {
-  opacity: 0.65;
+  filter: url("#pg-daylight");
 }
 
-/* Cards are translucent, so on a white page they would turn grey or white.
- * This puts the original dark page colour behind them; Dark Mode has no rule. */
-@layer components {
-  :where(html[data-theme="light"]) .pg-panel {
-    background-color: #0a0e14;
-  }
-
-  :where(html[data-theme="light"]) .pg-panel-glass {
-    background-color: rgb(3 10 22 / 0.86);
-  }
-
-  /* A card inside a card already sits on a dark backing */
-  :where(html[data-theme="light"] :is(.pg-panel, .pg-panel-surface, .pg-panel-glass)) .pg-panel {
-    background-color: transparent;
-  }
+/* The world map and its glows are light on black: screened, they stay light. */
+html[data-theme="light"] :is([data-hero-map], [data-hero-background] > .rounded-full) {
+  mix-blend-mode: screen;
 }
 
-/* These have a translucent colour of their own, so each gets the solid result:
- * bg-secondary at 80%, then the ad card colour at 70%, over the dark page. */
-html[data-theme="light"] .pg-panel-surface {
-  background-color: #0f141b;
+html[data-theme="light"] [data-hero-map] {
+  opacity: 1;
+  filter: brightness(1.9);
 }
 
-/* White at 4%, over the dark page */
-html[data-theme="light"] .pg-panel-pill {
-  background-color: #14181d;
+html[data-theme="light"] [data-hero-background] {
+  background:
+    radial-gradient(60% 70% at 8% 6%, rgb(255 255 255 / 0.85) 0%, rgb(255 255 255 / 0) 72%),
+    linear-gradient(180deg, #b9d5fa 0%, #a6c8f6 52%, #cfe2fc 100%);
 }
 
-/* Below desktop width this pill can sit over the hero text, so it stays clear */
-@media (min-width: 1024px) {
-  html[data-theme="light"] .pg-panel-pill-lg {
-    background-color: #14181d;
-  }
+html[data-theme="light"] [data-gateway-connection],
+html[data-theme="light"] [data-gateway-flow],
+html[data-theme="light"] [data-gateway-convergence],
+html[data-theme="light"] [data-gateway-trail] {
+  stroke: rgb(9 113 231 / 0.6);
 }
 
-/* The original hover adds a little more white */
-html[data-theme="light"] a.pg-panel-pill:hover {
-  background-color: #171a20;
+html[data-theme="light"] [data-gateway-node] circle:first-child {
+  fill: rgb(9 113 231 / 0.8);
 }
 
-/* The navy card colour, over the dark page */
-html[data-theme="light"] .pg-panel-navy {
-  background-color: #081223;
+/* Google's embed is already light; the dark design inverts it. */
+html[data-theme="light"] [data-contact-map] {
+  filter: none;
 }
 
-html[data-theme="light"] .pg-panel-media {
-  background-color: rgb(6 19 37 / 0.95);
+html[data-theme="light"] .prime-auth-metallic-title {
+  background-image: linear-gradient(180deg, #011464 0%, #012282 45%, #013ab2 100%);
+  text-shadow: none;
 }
 
-/* Text placed directly on the white page. Opt-in per element: add the class
- * only where the original pale colour cannot be read. The header classes apply
- * while the bar is transparent; once scrolled it is dark and keeps its colours. */
-html[data-theme="light"] .pg-page-text,
-html[data-theme="light"] [data-over-page] .pg-header-text {
-  color: #071428;
+html[data-theme="light"] .prime-auth-pill {
+  color: #fff;
+  background-image: linear-gradient(180deg, #4ea9f4 0%, #1262d0 48%, #0554b6 100%);
 }
 
-/* Titles that paint their letters with a pale gradient */
-html[data-theme="light"] .pg-page-text.bg-clip-text {
-  background-image: none;
+html[data-theme="light"] .prime-auth-pill-outline {
+  border-color: var(--pg-glass-edge);
+  color: #01145f;
+  background-image: linear-gradient(180deg, rgb(255 255 255 / 0.6) 0%, rgb(226 239 255 / 0.5) 100%);
 }
 
-html[data-theme="light"] [data-over-page] .pg-header-bar {
-  background-color: #071428;
+html[data-theme="light"] .testimonials-bullet:not(.testimonials-bullet-active) {
+  background-color: rgb(9 90 200 / 0.4);
+}
+
+html[data-theme="light"] .testimonials-bullet-active {
+  background-color: #0971e7;
 }
 
 /* Theme switch: a single page cross-fade (see ThemeProvider) */

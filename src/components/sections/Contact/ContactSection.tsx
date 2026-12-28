@@ -17,7 +17,7 @@ export async function ContactSection() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10"
       >
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgb(var(--pg-scrim-rgb,2_7_17)/0.28)_0%,rgb(var(--pg-scrim-rgb,6_17_29)/0.14)_45%,rgb(var(--pg-scrim-rgb,3_8_20)/0.34)_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgb(var(--pg-scrim-rgb,2_7_17)/calc(0.28*var(--pg-scrim-gain,1)))_0%,rgb(var(--pg-scrim-rgb,6_17_29)/calc(0.14*var(--pg-scrim-gain,1)))_45%,rgb(var(--pg-scrim-rgb,3_8_20)/calc(0.34*var(--pg-scrim-gain,1)))_100%)]" />
 
         <div className="absolute inset-0 opacity-[0.022] bg-[linear-gradient(rgba(255,255,255,.08)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.08)_1px,transparent_1px)] bg-[size:70px_70px]" />
 
@@ -40,7 +40,7 @@ export async function ContactSection() {
           className="mx-auto mt-10 flex max-w-md items-center gap-4"
         >
           <span className="h-px flex-1 bg-gradient-to-r from-transparent to-blue-400/30" />
-          <span className="h-2 w-2 rounded-full bg-blue-300 shadow-[0_0_14px_rgba(120,190,255,.9)]" />
+          <span className="h-2 w-2 rounded-full bg-blue-300 shadow-[0_0_14px_rgb(var(--pg-glow-rgb,120_190_255)/calc(0.9*var(--pg-glow-gain,1)))]" />
           <span className="h-px flex-1 bg-gradient-to-l from-transparent to-blue-400/30" />
         </div>
 
@@ -49,7 +49,7 @@ export async function ContactSection() {
           <ContactForm />
         </div>
 
-        <div data-home-reveal="supporting" className="pg-panel-glass mt-10 overflow-hidden rounded-[28px] border border-white/10 bg-[linear-gradient(180deg,rgba(8,18,35,0.74),rgba(8,18,35,0.48))] shadow-[0_30px_80px_rgba(0,0,0,.35)] backdrop-blur-[4px]">
+        <div data-home-reveal="supporting" className="mt-10 overflow-hidden rounded-[28px] border border-white/10 bg-[linear-gradient(180deg,rgb(var(--pg-surface-rgb,8_18_35)/calc(0.74*var(--pg-surface-gain,1))),rgb(var(--pg-surface-rgb,8_18_35)/calc(0.48*var(--pg-surface-gain,1))))] shadow-[0_30px_80px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.35*var(--pg-shadow-gain,1)))] backdrop-blur-[4px]">
           <ContactMap />
         </div>
       </div>

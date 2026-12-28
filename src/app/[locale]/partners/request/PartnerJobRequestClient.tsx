@@ -53,7 +53,7 @@ export function PartnerJobRequestClient() {
 
   return (
     <main className="mx-auto w-full max-w-[1120px] px-4 pb-20 pt-[124px] sm:px-6 md:px-8">
-      <section className="pg-panel-surface rounded-3xl border border-gold/20 bg-bg-secondary/80 p-7 backdrop-blur-xl md:p-10">
+      <section className="rounded-3xl border border-gold/20 bg-bg-secondary/80 p-7 backdrop-blur-xl md:p-10">
         <p className="text-xs font-semibold uppercase tracking-[0.24em] text-gold">Job Request Partners</p>
         <h1 className="mt-4 font-heading text-4xl text-text-primary">Request Hiring Support From Prime Global</h1>
         <p className="mt-4 max-w-3xl text-sm text-text-secondary">

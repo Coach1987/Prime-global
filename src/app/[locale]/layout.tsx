@@ -83,10 +83,10 @@ export async function generateViewport(): Promise<Viewport> {
   const { theme } = await readThemeContext();
 
   return {
-  width: "device-width",
-  initialScale: 1,
+    width: "device-width",
+    initialScale: 1,
     themeColor: THEME_CHROME_COLOR[theme],
-};
+  };
 }
 
 export default async function LocaleLayout({
@@ -157,9 +157,9 @@ export default async function LocaleLayout({
           />
 
           <ThemeProvider initialTheme={theme} initialScope={scope}>
-          <SmoothScrollProvider>
+            <SmoothScrollProvider>
               <AppFrame initialRole={session?.role ?? null}>{children}</AppFrame>
-          </SmoothScrollProvider>
+            </SmoothScrollProvider>
           </ThemeProvider>
         </NextIntlClientProvider>
         <GoogleAnalytics gaId="G-T0NWSPSHXX" />

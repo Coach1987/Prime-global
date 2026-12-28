@@ -109,7 +109,7 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
           initial="hidden"
           animate="visible"
           exit="exit"
-          className="fixed inset-0 z-50 md:top-[74px] md:overflow-y-auto bg-[#040b15]/95 backdrop-blur-2xl xl:hidden"
+          className="fixed inset-0 z-50 md:top-[74px] md:overflow-y-auto bg-[rgb(var(--pg-canvas-rgb,4_11_21)/0.95)] backdrop-blur-2xl xl:hidden"
           role="dialog"
           aria-modal="true"
           aria-label={t("openMenu")}
@@ -145,7 +145,7 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
                       onClick={(e) => handleClick(e, item.href)}
                       className={cn(
                         "group relative flex w-full select-none items-center overflow-hidden rounded-[18px] border px-4 py-4 text-[28px] font-heading leading-none [caret-color:transparent] transition-all duration-300",
-                        "focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-300/70 focus-visible:ring-offset-2 focus-visible:ring-offset-[#040b15]",
+                        "focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-300/70 focus-visible:ring-offset-2 focus-visible:ring-offset-[rgb(var(--pg-surface-rgb,4_11_21))]",
                         locale === "ar" ? "justify-end text-right" : "justify-start text-left",
                         active
                           ? "border-blue-300/30 bg-white/[0.06] text-blue-300"

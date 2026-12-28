@@ -34,11 +34,10 @@ export function Header() {
   return (
     <>
       <header
-        data-over-page={!scrolled || undefined}
         className={cn(
           "fixed inset-x-0 top-0 z-50 transition-all duration-500",
           scrolled
-            ? "h-[72px] border-b border-[#c9ab76]/20 bg-[var(--pg-header-bg)] backdrop-blur-[30px] shadow-[0_18px_50px_rgba(0,0,0,0.35)] md:h-[74px]"
+            ? "h-[72px] border-b border-[#c9ab76]/20 bg-[var(--pg-header-bg)] backdrop-blur-[30px] shadow-[0_18px_50px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.35*var(--pg-shadow-gain,1)))] md:h-[74px]"
             : "h-[72px] bg-transparent md:h-[92px]"
         )}
       >

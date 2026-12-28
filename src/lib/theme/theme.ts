@@ -18,7 +18,7 @@ export const THEME_COOKIE_MAX_AGE = 60 * 60 * 24 * 365;
 
 export const THEME_CHROME_COLOR: Record<Theme, string> = {
   dark: "#0A0E14",
-  light: "#FFFFFF",
+  light: "#D9E8FD",
 };
 
 const SCOPE_PATTERN = /^(guest|u[0-9a-z]{1,16})$/;

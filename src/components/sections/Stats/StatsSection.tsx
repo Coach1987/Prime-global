@@ -41,7 +41,7 @@ export function StatsSection() {
             return (
               <div
                 key={key}
-                className="pg-panel-glass rounded-[24px] border border-white/10 bg-[linear-gradient(180deg,rgba(8,18,35,0.72),rgba(8,18,35,0.44))] p-7 shadow-[0_18px_45px_rgba(0,0,0,0.2)] backdrop-blur-[6px]"
+                className="rounded-[24px] border border-white/10 bg-[linear-gradient(180deg,rgb(var(--pg-surface-rgb,8_18_35)/calc(0.72*var(--pg-surface-gain,1))),rgb(var(--pg-surface-rgb,8_18_35)/calc(0.44*var(--pg-surface-gain,1))))] p-7 shadow-[0_18px_45px_rgb(var(--pg-shadow-rgb,0_0_0)/calc(0.2*var(--pg-shadow-gain,1)))] backdrop-blur-[6px]"
               >
                 <div className="font-heading text-4xl text-blue-300 sm:text-5xl">
                   {value === null ? (

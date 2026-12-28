@@ -200,7 +200,7 @@ export function HeroGatewayLayer() {
 
       <div data-gateway-aperture className="absolute inset-[-8%] bg-[radial-gradient(ellipse_at_50%_42%,rgba(173,210,244,0.12)_0%,rgba(91,155,218,0.08)_18%,rgba(30,82,140,0.04)_38%,rgba(2,8,20,0)_68%)]" />
       <div data-gateway-exposure className="absolute inset-0 bg-[linear-gradient(90deg,rgba(108,170,226,0.08)_0%,rgba(209,229,247,0.2)_50%,rgba(108,170,226,0.08)_100%)]" />
-      <div data-gateway-transition className="absolute inset-x-0 bottom-0 h-[34%] bg-[linear-gradient(180deg,rgba(4,9,19,0)_0%,rgb(var(--pg-scrim-rgb,4_9_19)/0.35)_35%,rgb(var(--pg-scrim-rgb,4_9_19)/0.82)_70%,rgb(var(--pg-canvas-rgb,4_9_19))_100%)]" />
+      <div data-gateway-transition className="absolute inset-x-0 bottom-0 h-[34%] bg-[linear-gradient(180deg,rgba(4,9,19,0)_0%,rgb(var(--pg-scrim-rgb,4_9_19)/calc(0.35*var(--pg-scrim-gain,1)))_35%,rgb(var(--pg-scrim-rgb,4_9_19)/calc(0.82*var(--pg-scrim-gain,1)))_70%,rgb(var(--pg-canvas-rgb,4_9_19))_100%)]" />
     </div>
   );
 }

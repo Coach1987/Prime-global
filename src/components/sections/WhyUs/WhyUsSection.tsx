@@ -17,7 +17,7 @@ export function WhyUsSection() {
         aria-hidden="true"
         className="absolute inset-0 -z-10"
       >
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgb(var(--pg-scrim-rgb,4_11_22)/0.28)_0%,rgb(var(--pg-scrim-rgb,7_19_32)/0.12)_45%,rgb(var(--pg-scrim-rgb,3_8_20)/0.34)_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgb(var(--pg-scrim-rgb,4_11_22)/calc(0.28*var(--pg-scrim-gain,1)))_0%,rgb(var(--pg-scrim-rgb,7_19_32)/calc(0.12*var(--pg-scrim-gain,1)))_45%,rgb(var(--pg-scrim-rgb,3_8_20)/calc(0.34*var(--pg-scrim-gain,1)))_100%)]" />
 
         <div className="absolute left-1/2 top-0 h-px w-[70%] -translate-x-1/2 bg-gradient-to-r from-transparent via-blue-300/25 to-transparent" />
 

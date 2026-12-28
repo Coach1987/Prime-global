@@ -290,7 +290,7 @@ export function UnifiedAuthExperience() {
   if (!authReady) {
     return (
       <main className="mx-auto w-full max-w-[1120px] px-4 pb-20 pt-[124px] sm:px-6 md:px-8">
-        <section className="pg-panel rounded-[32px] border border-blue-200/20 bg-[linear-gradient(160deg,rgba(9,20,38,0.88),rgba(4,12,24,0.84))] p-7 shadow-[0_28px_72px_rgba(3,9,24,0.42),0_0_0_1px_rgba(103,161,228,0.12),0_0_34px_rgba(57,124,209,0.16)] backdrop-blur-[18px] md:p-10">
+        <section className="rounded-[32px] border border-blue-200/20 bg-[linear-gradient(160deg,rgb(var(--pg-surface-rgb,9_20_38)/calc(0.88*var(--pg-surface-gain,1))),rgb(var(--pg-surface-rgb,4_12_24)/calc(0.84*var(--pg-surface-gain,1))))] p-7 shadow-[0_28px_72px_rgb(var(--pg-shadow-rgb,3_9_24)/calc(0.42*var(--pg-shadow-gain,1))),0_0_0_1px_rgb(var(--pg-glow-rgb,103_161_228)/calc(0.12*var(--pg-glow-gain,1))),0_0_34px_rgb(var(--pg-glow-rgb,57_124_209)/calc(0.16*var(--pg-glow-gain,1)))] backdrop-blur-[18px] md:p-10">
           <PrimePageTitle>{isArabic ? "بوابة المصادقة" : "Authentication Gateway"}</PrimePageTitle>
           <p className="mt-3 text-sm text-text-secondary">
             {isArabic
@@ -304,7 +304,7 @@ export function UnifiedAuthExperience() {
 
   return (
     <main className="mx-auto w-full max-w-[1120px] px-4 pb-20 pt-[124px] sm:px-6 md:px-8">
-      <section className="pg-panel rounded-[32px] border border-blue-200/20 bg-[linear-gradient(160deg,rgba(9,20,38,0.88),rgba(4,12,24,0.84))] p-7 shadow-[0_28px_72px_rgba(3,9,24,0.42),0_0_0_1px_rgba(103,161,228,0.12),0_0_34px_rgba(57,124,209,0.16)] backdrop-blur-[18px] md:p-10">
+      <section className="rounded-[32px] border border-blue-200/20 bg-[linear-gradient(160deg,rgb(var(--pg-surface-rgb,9_20_38)/calc(0.88*var(--pg-surface-gain,1))),rgb(var(--pg-surface-rgb,4_12_24)/calc(0.84*var(--pg-surface-gain,1))))] p-7 shadow-[0_28px_72px_rgb(var(--pg-shadow-rgb,3_9_24)/calc(0.42*var(--pg-shadow-gain,1))),0_0_0_1px_rgb(var(--pg-glow-rgb,103_161_228)/calc(0.12*var(--pg-glow-gain,1))),0_0_34px_rgb(var(--pg-glow-rgb,57_124_209)/calc(0.16*var(--pg-glow-gain,1)))] backdrop-blur-[18px] md:p-10">
         <PrimePageTitle>{isArabic ? "بوابة المصادقة" : "Authentication Gateway"}</PrimePageTitle>
         <p className="mt-3 max-w-3xl text-sm leading-7 text-text-secondary">
           {isArabic
@@ -332,7 +332,7 @@ export function UnifiedAuthExperience() {
           />
         </div>
 
-        <div className="mt-8 rounded-[28px] border border-blue-200/20 bg-[#071428]/72 p-6 md:p-8">
+        <div className="mt-8 rounded-[28px] border border-blue-200/20 bg-[var(--pg-card-bg)] p-6 md:p-8">
           <div className="max-w-3xl">
             <h1 className="font-heading text-3xl text-text-primary md:text-[34px]">{headline}</h1>
             <p className="mt-3 text-sm leading-7 text-text-secondary">{description}</p>
@@ -801,7 +801,7 @@ function CandidateRegisterForm({
         </PrimeLabel>
       </div>
 
-      <label className="flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[#071428]/75 px-4 py-3 text-sm text-text-secondary">
+      <label className="flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/calc(0.75*var(--pg-surface-gain,1)))] px-4 py-3 text-sm text-text-secondary">
         <PrimeCheckbox
           type="checkbox"
           checked={form.acceptTerms}
@@ -815,7 +815,7 @@ function CandidateRegisterForm({
         </span>
       </label>
 
-      <label className="flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[#071428]/75 px-4 py-3 text-sm text-text-secondary">
+      <label className="flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/calc(0.75*var(--pg-surface-gain,1)))] px-4 py-3 text-sm text-text-secondary">
         <PrimeCheckbox
           type="checkbox"
           checked={form.acceptPrivacyPolicy}
@@ -1056,7 +1056,7 @@ function EmployerRegisterForm({
         {fieldErrors.companyDescription ? <p id="employer-register-companyDescription-error" className="mt-1 text-xs text-red-300">{fieldErrors.companyDescription}</p> : null}
       </PrimeLabel>
 
-      <label data-tour="company-verification" htmlFor="employer-register-acceptTerms" className="md:col-span-2 flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[#071428]/75 px-4 py-3 text-sm text-text-secondary">
+      <label data-tour="company-verification" htmlFor="employer-register-acceptTerms" className="md:col-span-2 flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/calc(0.75*var(--pg-surface-gain,1)))] px-4 py-3 text-sm text-text-secondary">
         <PrimeCheckbox id="employer-register-acceptTerms" name="acceptTerms" type="checkbox" aria-invalid={Boolean(fieldErrors.acceptTerms)} aria-describedby={fieldErrors.acceptTerms ? "employer-register-error" : undefined} checked={acceptTerms} onChange={(event) => setAcceptTerms(event.target.checked)} />
         <span>
           {isArabic ? "أوافق على " : "I agree to the "}
@@ -1069,7 +1069,7 @@ function EmployerRegisterForm({
         </span>
       </label>
 
-      <label htmlFor="employer-register-acceptEmployerAgreement" className="md:col-span-2 flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[#071428]/75 px-4 py-3 text-sm text-text-secondary">
+      <label htmlFor="employer-register-acceptEmployerAgreement" className="md:col-span-2 flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/calc(0.75*var(--pg-surface-gain,1)))] px-4 py-3 text-sm text-text-secondary">
         <PrimeCheckbox
           id="employer-register-acceptEmployerAgreement"
           name="acceptEmployerAgreement"
@@ -1090,7 +1090,7 @@ function EmployerRegisterForm({
         </span>
       </label>
 
-      <label htmlFor="employer-register-acceptPrivacyPolicy" className="md:col-span-2 flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[#071428]/75 px-4 py-3 text-sm text-text-secondary">
+      <label htmlFor="employer-register-acceptPrivacyPolicy" className="md:col-span-2 flex min-h-12 items-start gap-3 rounded-2xl border border-blue-200/20 bg-[rgb(var(--pg-surface-rgb,7_20_40)/calc(0.75*var(--pg-surface-gain,1)))] px-4 py-3 text-sm text-text-secondary">
         <PrimeCheckbox
           id="employer-register-acceptPrivacyPolicy"
           name="acceptPrivacyPolicy"
