@@ -52,7 +52,7 @@
 المطبقة.
 
 ## 12. التواصل
-دعم المرشحين والخصوصية: [privacy@primeglobal.tn](mailto:privacy@primeglobal.tn)
+دعم المرشحين والخصوصية: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## مستندات قانونية ذات صلة
 - [شروط الاستخدام](TERMS_OF_SERVICE.md)

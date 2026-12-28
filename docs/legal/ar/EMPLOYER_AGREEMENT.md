@@ -58,7 +58,7 @@ Global اتخاذ إجراءات حماية المنصة والمستخدمين.
 يحدد العقد التجاري القانون الحاكم وآلية فض النزاعات.
 
 ## 14. التواصل
-العقود القانونية لأصحاب العمل: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+العقود القانونية لأصحاب العمل: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## مستندات قانونية ذات صلة
 - [شروط الاستخدام](TERMS_OF_SERVICE.md)

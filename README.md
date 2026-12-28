@@ -72,7 +72,7 @@ messages/
 
 | Variable | Required? | Purpose |
 |---|---|---|
-| `NEXT_PUBLIC_SITE_URL` | Recommended for production | Canonical site URL used in metadata, sitemap, robots.txt, and JSON-LD. Falls back to Vercel's own preview URL, then to `https://www.primeglobal.tn`, if unset. |
+| `NEXT_PUBLIC_SITE_URL` | Recommended for production | Canonical site URL used in metadata, sitemap, robots.txt, and JSON-LD. Falls back to Vercel's own preview URL, then to `https://www.primeglobal.pro`, if unset. |
 | `SUPABASE_URL` | Required for careers submission API | Supabase project URL used by backend API routes. |
 | `NEXT_PUBLIC_SUPABASE_URL` | Optional fallback | Public alias for the same project URL; server code falls back to this if `SUPABASE_URL` is not set. |
 | `SUPABASE_ANON_KEY` | Optional in current server flow | Reserved for client-side Supabase usage if enabled later. |

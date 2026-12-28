@@ -80,7 +80,7 @@ platform updates.
 
 ## 10. Contact
 
-Cookie and tracking questions: [privacy@primeglobal.tn](mailto:privacy@primeglobal.tn)
+Cookie and tracking questions: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## Related Legal Documents
 

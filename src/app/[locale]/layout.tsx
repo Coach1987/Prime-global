@@ -5,6 +5,7 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { isLocale } from "@/lib/constants/locales";
+import { CONTACT_INFO } from "@/lib/constants/contact";
 import { SITE_URL } from "@/lib/constants/site";
 import { displaySerif, inter, tajawal } from "@/lib/fonts";
 import { AppFrame } from "@/components/layout/AppFrame";
@@ -129,7 +130,7 @@ export default async function LocaleLayout({
       addressLocality: "Sousse",
       addressCountry: "TN",
     },
-    email: "info@primeglobal.tn",
+    email: CONTACT_INFO.email,
   };
 
   return (

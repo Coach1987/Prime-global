@@ -78,7 +78,7 @@ landscape, architecture, and regulatory expectations.
 
 ## 10. Contact
 
-Security reporting and trust inquiries: [security@primeglobal.tn](mailto:security@primeglobal.tn)
+Security reporting and trust inquiries: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## Related Legal Documents
 

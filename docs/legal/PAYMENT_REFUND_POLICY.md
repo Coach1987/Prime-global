@@ -70,8 +70,8 @@ requirements. Contract-specific terms prevail where conflict exists.
 
 ## 11. Contact
 
-Billing and contracts: [finance@primeglobal.tn](mailto:finance@primeglobal.tn)  
-Legal escalations: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+Billing and contracts: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)  
+Legal escalations: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## Related Legal Documents
 

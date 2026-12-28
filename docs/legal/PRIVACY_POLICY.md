@@ -123,8 +123,8 @@ channels.
 ## 15. Contact
 
 Privacy requests and inquiries:  
-[privacy@primeglobal.tn](mailto:privacy@primeglobal.tn)  
-General legal contact: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+[owner@primeglobal.pro](mailto:owner@primeglobal.pro)  
+General legal contact: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## Related Legal Documents
 

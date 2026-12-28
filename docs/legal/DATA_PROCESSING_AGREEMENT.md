@@ -86,8 +86,8 @@ except where non-waivable statutory obligations apply.
 ## 13. Contact
 
 Data protection operations:  
-[privacy@primeglobal.tn](mailto:privacy@primeglobal.tn)  
-Contract matters: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+[owner@primeglobal.pro](mailto:owner@primeglobal.pro)  
+Contract matters: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## Related Legal Documents
 

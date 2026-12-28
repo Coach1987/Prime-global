@@ -78,7 +78,7 @@
 يجوز تحديث هذه الشروط دوريًا، وتُبلّغ التغييرات الجوهرية عبر قنوات مناسبة.
 
 ## 19. التواصل
-الاستفسارات القانونية والامتثال: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+الاستفسارات القانونية والامتثال: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## مستندات قانونية ذات صلة
 - [سياسة الخصوصية](PRIVACY_POLICY.md)

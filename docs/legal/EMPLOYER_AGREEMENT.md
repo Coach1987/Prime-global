@@ -96,7 +96,7 @@ agreement.
 
 ## 15. Contact
 
-Employer contracts and legal operations: [legal@primeglobal.tn](mailto:legal@primeglobal.tn)
+Employer contracts and legal operations: [owner@primeglobal.pro](mailto:owner@primeglobal.pro)
 
 ## Related Legal Documents
 
